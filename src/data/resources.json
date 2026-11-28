@@ -1,11 +1,1243 @@
 [
   {
+    "slug": "xi-ju-jie-an-pai-yin-fa-zheng-yi",
+    "title": "戏剧节安排引发争议",
+    "type": "yxtimes",
+    "date": "2012.10.25",
+    "contentFile": "xi-ju-jie-an-pai-yin-fa-zheng-yi.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/20121025195025"
+  },
+  {
+    "slug": "mo-ni-lian-he-guo-zhao-xian-he-wen-ti-hui-yi-zai-xiao-ju-hang",
+    "title": "模拟联合国“朝鲜核问题”会议在校举行",
+    "type": "yxtimes",
+    "date": "2012.10.29",
+    "contentFile": "mo-ni-lian-he-guo-zhao-xian-he-wen-ti-hui-yi-zai-xiao-ju-hang.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/20121029190618"
+  },
+  {
+    "slug": "ting-ting-niu-dai-de-sheng-yin-zhuan-fang-xi-ju-jie-xue-sheng-fu-ze-ren",
+    "title": "听听“纽带”的声音——专访戏剧节学生负责人",
+    "type": "yxtimes",
+    "date": "2012.11.1",
+    "contentFile": "ting-ting-niu-dai-de-sheng-yin-zhuan-fang-xi-ju-jie-xue-sheng-fu-ze-ren.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/201211194534"
+  },
+  {
+    "slug": "xin-men-jin-zhi-du-qie-shi-bao-zhang-xue-sheng-an-quan",
+    "title": "新门禁制度，切实保障学生安全",
+    "type": "yxtimes",
+    "date": "2012.12.20",
+    "contentFile": "xin-men-jin-zhi-du-qie-shi-bao-zhang-xue-sheng-an-quan.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/20121220214621"
+  },
+  {
+    "slug": "chuang-yi-jin-hang-shi-zhuan-fang-chuang-mei-gong-zuo-shi-gu-gan-chen-zi-sheng",
+    "title": "创意进行时——专访创媒工作室骨干陈紫晟",
+    "type": "yxtimes",
+    "date": "2012.12.26",
+    "contentFile": "chuang-yi-jin-hang-shi-zhuan-fang-chuang-mei-gong-zuo-shi-gu-gan-chen-zi-sheng.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/20121226213348"
+  },
+  {
+    "slug": "cong-guan-dian-dao-guan-dian",
+    "title": "从观点，到观点",
+    "type": "yxtimes",
+    "date": "2013.1.27",
+    "contentFile": "cong-guan-dian-dao-guan-dian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013127182746"
+  },
+  {
+    "slug": "zi-si-de-qing-chun",
+    "title": "自私的青春",
+    "type": "yxtimes",
+    "date": "2013.1.27",
+    "contentFile": "zi-si-de-qing-chun.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013127181529"
+  },
+  {
+    "slug": "guo-qi-xia-jiang-hua-tou-tian-huan-ri-bo-ya-sheng-qi-zhu-chi-quan-bei-ting",
+    "title": "国旗下讲话偷天换日，博雅升旗主持权被停",
+    "type": "yxtimes",
+    "date": "2013.1.27",
+    "contentFile": "guo-qi-xia-jiang-hua-tou-tian-huan-ri-bo-ya-sheng-qi-zhu-chi-quan-bei-ting.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013127180640"
+  },
+  {
+    "slug": "cong-yi-jian-dao-ji-jian",
+    "title": "从异见，到己见",
+    "type": "yxtimes",
+    "date": "2013.1.28",
+    "contentFile": "cong-yi-jian-dao-ji-jian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013128220515"
+  },
+  {
+    "slug": "yi-wo-zhi-ming-chen-wo-zhi-ci-feng-wo-zhi-ming-zhi-wo-zhi-yi",
+    "title": "以我之名，陈我之辞 奉我之命，质我之疑",
+    "type": "yxtimes",
+    "date": "2013.1.28",
+    "contentFile": "yi-wo-zhi-ming-chen-wo-zhi-ci-feng-wo-zhi-ming-zhi-wo-zhi-yi.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013128220140"
+  },
+  {
+    "slug": "bo-ya-xue-yuan-sheng-qi-quan-bei-zan-ting-zhi-yuan-wei",
+    "title": "博雅学院升旗权被暂停之原委",
+    "type": "yxtimes",
+    "date": "2013.1.28",
+    "contentFile": "bo-ya-xue-yuan-sheng-qi-quan-bei-zan-ting-zhi-yuan-wei.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013128173735"
+  },
+  {
+    "slug": "suan-shi-mo-ying-xiong",
+    "title": "算什么英雄",
+    "type": "yxtimes",
+    "date": "2013.1.28",
+    "contentFile": "suan-shi-mo-ying-xiong.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013128122137"
+  },
+  {
+    "slug": "jiao-xiao-de-ren-ni-men-du-zai-chen-mo",
+    "title": "叫嚣的人 你们都在沉默",
+    "type": "yxtimes",
+    "date": "2013.1.28",
+    "contentFile": "jiao-xiao-de-ren-ni-men-du-zai-chen-mo.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013128121523"
+  },
+  {
+    "slug": "guo-qi-xia-jiang-hua-tou-tian-huan-ri-zhuan-ti",
+    "title": "【国旗下讲话偷天换日专题】",
+    "type": "yxtimes",
+    "date": "2013.1.28",
+    "contentFile": "guo-qi-xia-jiang-hua-tou-tian-huan-ri-zhuan-ti.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013128123047"
+  },
+  {
+    "slug": "xue-xi-fu-li-shuo-li-jiao-yu-cong-xiao-xue-kai-shi",
+    "title": "【学习福利】说理教育从小学开始",
+    "type": "yxtimes",
+    "date": "2013.1.28",
+    "contentFile": "xue-xi-fu-li-shuo-li-jiao-yu-cong-xiao-xue-kai-shi.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013128233559"
+  },
+  {
+    "slug": "mo-lian-hui-yi-can-hui-qing-kuang-shuo-ming",
+    "title": "模联会议参会情况说明",
+    "type": "yxtimes",
+    "date": "2013.1.29",
+    "contentFile": "mo-lian-hui-yi-can-hui-qing-kuang-shuo-ming.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/201312924539"
+  },
+  {
+    "slug": "guan-yu-she-lian",
+    "title": "关于社联",
+    "type": "yxtimes",
+    "date": "2013.1.29",
+    "contentFile": "guan-yu-she-lian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/201312921729"
+  },
+  {
+    "slug": "guan-yu-zun-xun-zhi-du-yu-gai-bian-zhi-du",
+    "title": "关于遵循制度与改变制度",
+    "type": "yxtimes",
+    "date": "2013.1.29",
+    "contentFile": "guan-yu-zun-xun-zhi-du-yu-gai-bian-zhi-du.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/201312921527"
+  },
+  {
+    "slug": "he-lai-bei-da-fu-zhong-zhi-guan-ming",
+    "title": "何来北大附中之冠名?",
+    "type": "yxtimes",
+    "date": "2013.1.29",
+    "contentFile": "he-lai-bei-da-fu-zhong-zhi-guan-ming.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/201312920745"
+  },
+  {
+    "slug": "min-zhu-dao-min-cui-de-ju-li",
+    "title": "民主到民粹的距离",
+    "type": "yxtimes",
+    "date": "2013.1.29",
+    "contentFile": "min-zhu-dao-min-cui-de-ju-li.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013129124612"
+  },
+  {
+    "slug": "huan-gao-shi-jian-zhi-wo-jian",
+    "title": "换稿事件之我见",
+    "type": "yxtimes",
+    "date": "2013.1.29",
+    "contentFile": "huan-gao-shi-jian-zhi-wo-jian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013129124341"
+  },
+  {
+    "slug": "hui-ying-ting-ting-mo-lian-nei-bu-de-sheng-yin-zhuan-fang-mo-lian-qian-she-chang-kang-ya-ran",
+    "title": "【回应】听听模联内部的声音——专访模联前社长康雅然",
+    "type": "yxtimes",
+    "date": "2013.1.31",
+    "contentFile": "hui-ying-ting-ting-mo-lian-nei-bu-de-sheng-yin-zhuan-fang-mo-lian-qian-she-chang-kang-ya-ran.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013131212202"
+  },
+  {
+    "slug": "ye-tan-yi-xia-huan-gao-shi-jian",
+    "title": "也谈一下换稿事件",
+    "type": "yxtimes",
+    "date": "2013.2.4",
+    "contentFile": "ye-tan-yi-xia-huan-gao-shi-jian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/201324233604"
+  },
+  {
+    "slug": "gao-de-nei-rong-zao-gai-lai-le",
+    "title": "稿的内容早该来了",
+    "type": "yxtimes",
+    "date": "2013.2.4",
+    "contentFile": "gao-de-nei-rong-zao-gai-lai-le.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/201324203532"
+  },
+  {
+    "slug": "guan-yu-da-ya-mo-lian-de-shuo-fa",
+    "title": "关于打压模联的说法",
+    "type": "yxtimes",
+    "date": "2013.2.4",
+    "contentFile": "guan-yu-da-ya-mo-lian-de-shuo-fa.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/201324160229"
+  },
+  {
+    "slug": "tan-dao-min-zhu",
+    "title": "谈到民主",
+    "type": "yxtimes",
+    "date": "2013.2.5",
+    "contentFile": "tan-dao-min-zhu.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/201325160534"
+  },
+  {
+    "slug": "she-tuan-chuang-mei-zen-mo-le-chuang-mei-ji-ke-lao-shi-she-lian-san-fang-chu-ci-gong-kai-hui-ying-chuang-mei-shi-jian",
+    "title": "【社团】创媒怎么了——创媒、纪科老师、社联三方初次公开回应创媒事件",
+    "type": "yxtimes",
+    "date": "2013.3.10",
+    "contentFile": "she-tuan-chuang-mei-zen-mo-le-chuang-mei-ji-ke-lao-shi-she-lian-san-fang-chu-ci-gong-kai-hui-ying-chuang-mei-shi-jian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/2013310143108"
+  },
+  {
+    "slug": "xin-men-jin-zhi-du-re-yi",
+    "title": "新门禁制度热议",
+    "type": "yxtimes",
+    "date": "2013.5.2",
+    "contentFile": "xin-men-jin-zhi-du-re-yi.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51824dff670c4925a6000017"
+  },
+  {
+    "slug": "wang-zheng-xiao-chang-tan-jiao-gai",
+    "title": "王铮校长谈教改",
+    "type": "yxtimes",
+    "date": "2013.5.2",
+    "contentFile": "wang-zheng-xiao-chang-tan-jiao-gai.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5181d904670c49c4ae000008"
+  },
+  {
+    "slug": "pi-pan-xing-si-wei-sao-mang-xue-hui-qu-fen-shi-shi-yu-guan-dian",
+    "title": "批判性思维扫盲：学会区分\"事实\"与\"观点\"",
+    "type": "yxtimes",
+    "date": "2013.5.3",
+    "contentFile": "pi-pan-xing-si-wei-sao-mang-xue-hui-qu-fen-shi-shi-yu-guan-dian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51834d54670c49236b000003"
+  },
+  {
+    "slug": "xue-sheng-zi-zhi-wen-ti-zhi-yan-jiu",
+    "title": "学生自治问题之研究",
+    "type": "yxtimes",
+    "date": "2013.5.3",
+    "contentFile": "xue-sheng-zi-zhi-wen-ti-zhi-yan-jiu.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51834d1c670c491536000003"
+  },
+  {
+    "slug": "shuo-li-jiao-yu-cong-xiao-xue-kai-shi",
+    "title": "说理教育从小学开始",
+    "type": "yxtimes",
+    "date": "2013.5.3",
+    "contentFile": "shuo-li-jiao-yu-cong-xiao-xue-kai-shi.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51834ce5670c491536000002"
+  },
+  {
+    "slug": "de-zhi-wo-xing",
+    "title": "得  之  我  幸",
+    "type": "yxtimes",
+    "date": "2013.5.3",
+    "contentFile": "de-zhi-wo-xing.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/518340aa670c491536000001"
+  },
+  {
+    "slug": "lai-zi-jia-chang-de-xin-sheng",
+    "title": "来自家长的心声",
+    "type": "yxtimes",
+    "date": "2013.5.31",
+    "contentFile": "lai-zi-jia-chang-de-xin-sheng.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51a8b489670c49b330000006"
+  },
+  {
+    "slug": "qing-chun-wu-hui-hui-mou-jia-chang-de-xin-sheng",
+    "title": "青春无悔——回某家长的心声",
+    "type": "yxtimes",
+    "date": "2013.6.3",
+    "contentFile": "qing-chun-wu-hui-hui-mou-jia-chang-de-xin-sheng.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51abe23b670c49e297000001"
+  },
+  {
+    "slug": "ye-tan-cheng-xin-fu-zhong-pu-tong-jiao-shi-hui-fu-jia-chang-de-xin-sheng",
+    "title": "也谈诚信——附中普通教师回复家长的心声",
+    "type": "yxtimes",
+    "date": "2013.6.4",
+    "contentFile": "ye-tan-cheng-xin-fu-zhong-pu-tong-jiao-shi-hui-fu-jia-chang-de-xin-sheng.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51ad4540670c49e297000008"
+  },
+  {
+    "slug": "fu-zhong-gao-san-gai-ge-zhi-wo-jian",
+    "title": "附中高三改革之我见",
+    "type": "yxtimes",
+    "date": "2013.6.6",
+    "contentFile": "fu-zhong-gao-san-gai-ge-zhi-wo-jian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51b023c7670c4934c000000e"
+  },
+  {
+    "slug": "guan-yu-fu-zhong-sheng-huo-ge-ren-gan-wu-chun-cui-ge-ren",
+    "title": "关于附中生活，个人感悟（纯粹个人）",
+    "type": "yxtimes",
+    "date": "2013.6.11",
+    "contentFile": "guan-yu-fu-zhong-sheng-huo-ge-ren-gan-wu-chun-cui-ge-ren.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51b692e1670c492f7e000021"
+  },
+  {
+    "slug": "ai-yu-bi-sai-xue-chang-yu-tuan",
+    "title": "爱与闭塞，学长与团……",
+    "type": "yxtimes",
+    "date": "2013.6.11",
+    "contentFile": "ai-yu-bi-sai-xue-chang-yu-tuan.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51b66b98670c49691f000020"
+  },
+  {
+    "slug": "gao-san-mo-shi-jie-shao",
+    "title": "高三模式介绍",
+    "type": "yxtimes",
+    "date": "2013.7.1",
+    "contentFile": "gao-san-mo-shi-jie-shao.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51d113f2670c49e29700003d"
+  },
+  {
+    "slug": "yi-dan-yuan-ge-ju-te-se-jiu-shi-wo-men-zui-da-de-te-se",
+    "title": "[一单元] 各具特色就是我们最大的特色",
+    "type": "yxtimes",
+    "date": "2013.7.19",
+    "contentFile": "yi-dan-yuan-ge-ju-te-se-jiu-shi-wo-men-zui-da-de-te-se.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51e8eca6670c49f40e000036"
+  },
+  {
+    "slug": "gao-duan-yang-qi-shang-dang-ci-zhi-dao-er-dun-wen-ti-da-jie-da",
+    "title": "【高端洋气上档次之道尔顿问题大解答】",
+    "type": "yxtimes",
+    "date": "2013.7.20",
+    "contentFile": "gao-duan-yang-qi-shang-dang-ci-zhi-dao-er-dun-wen-ti-da-jie-da.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51e9fbf2670c4919fc00003c"
+  },
+  {
+    "slug": "san-dan-yuan-jian-jie-xue-di-xue-mei-huan-bu-kuai-dao-wan-li-lai",
+    "title": "三单元简介——学弟学妹还不快到碗里来~",
+    "type": "yxtimes",
+    "date": "2013.7.23",
+    "contentFile": "san-dan-yuan-jian-jie-xue-di-xue-mei-huan-bu-kuai-dao-wan-li-lai.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51ee3747670c49c11d000086"
+  },
+  {
+    "slug": "qi-yue-the4thinternationalsymposiuminhanaacademyseoul",
+    "title": "【七月】the 4th International Symposium in Hana Academy, Seoul",
+    "type": "yxtimes",
+    "date": "2013.7.28",
+    "contentFile": "qi-yue-the4thinternationalsymposiuminhanaacademyseoul.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51f47d2e670c4907a800001c"
+  },
+  {
+    "slug": "suo-wei-han-ya-gao-zhong-zhi-lu-zhe-shi-yi-ge-xiao-xiao-de-jiao-liu-huo-dong-zhe-shi-yi-pian-duan-duan-de-gan-yan",
+    "title": "【所谓韩亚高中之旅】这是一个小小的交流活动，这是一篇短短的感言",
+    "type": "yxtimes",
+    "date": "2013.7.29",
+    "contentFile": "suo-wei-han-ya-gao-zhong-zhi-lu-zhe-shi-yi-ge-xiao-xiao-de-jiao-liu-huo-dong-zhe-shi-yi-pian-duan-duan-de-gan-yan.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51f67af0670c493a23000030"
+  },
+  {
+    "slug": "bei-da-fu-zhong-zheng-ti-jie-shao-2013-ban",
+    "title": "北大附中整体介绍2013版",
+    "type": "yxtimes",
+    "date": "2013.7.31",
+    "contentFile": "bei-da-fu-zhong-zheng-ti-jie-shao-2013-ban.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/51f91aa6670c49afb8000001"
+  },
+  {
+    "slug": "ti-wen-de-zhi-hui",
+    "title": "提问的智慧",
+    "type": "yxtimes",
+    "date": "2013.8.11",
+    "contentFile": "ti-wen-de-zhi-hui.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/520742ea670c499bc6000186"
+  },
+  {
+    "slug": "qin-li-zhe-tan-bei-da-fu-zhong-bo-ya-xue-yuan-2016-jie-mian-shi-gan-shou",
+    "title": "亲历者谈北大附中博雅学院2016届面试感受",
+    "type": "yxtimes",
+    "date": "2013.8.17",
+    "contentFile": "qin-li-zhe-tan-bei-da-fu-zhong-bo-ya-xue-yuan-2016-jie-mian-shi-gan-shou.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/520f9df8670c499bc60001c9"
+  },
+  {
+    "slug": "25-ri-xuan-ke-shuo-ming",
+    "title": "25日选课说明",
+    "type": "yxtimes",
+    "date": "2013.8.25",
+    "contentFile": "25-ri-xuan-ke-shuo-ming.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5219d98b670c499bc60002d8"
+  },
+  {
+    "slug": "ti-yu-ke-cheng-shou-ce",
+    "title": "体育课程手册",
+    "type": "yxtimes",
+    "date": "2013.8.25",
+    "contentFile": "ti-yu-ke-cheng-shou-ce.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5219bae8670c49ae3c000297"
+  },
+  {
+    "slug": "ti-yu-xuan-ke-shuo-ming",
+    "title": "体育选课说明",
+    "type": "yxtimes",
+    "date": "2013.8.25",
+    "contentFile": "ti-yu-xuan-ke-shuo-ming.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5219b83c670c499bc6000235"
+  },
+  {
+    "slug": "cheng-yi-shu-yuan-jun-xun-bao-dao-xi-lie-zhi-xin-sheng-bao-dao-di-yi-tian",
+    "title": "诚意书院军训报道系列之新生报到第一天",
+    "type": "yxtimes",
+    "date": "2013.8.25",
+    "contentFile": "cheng-yi-shu-yuan-jun-xun-bao-dao-xi-lie-zhi-xin-sheng-bao-dao-di-yi-tian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5219b824670c494ccc0002c0"
+  },
+  {
+    "slug": "jun-xun-jian-bao-2013-nian-8-yue-24-ri",
+    "title": "军训简报（2013年8月24日）",
+    "type": "yxtimes",
+    "date": "2013.8.25",
+    "contentFile": "jun-xun-jian-bao-2013-nian-8-yue-24-ri.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5219a936670c494ccc00029c"
+  },
+  {
+    "slug": "xuan-ke-da-yi",
+    "title": "选课答疑",
+    "type": "yxtimes",
+    "date": "2013.8.25",
+    "contentFile": "xuan-ke-da-yi.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5219878a670c494ccc00028f"
+  },
+  {
+    "slug": "cheng-yi-shu-yuan-jun-xun-bao-dao-zhi-di-er-tian",
+    "title": "诚意书院军训报道之第二天",
+    "type": "yxtimes",
+    "date": "2013.8.26",
+    "contentFile": "cheng-yi-shu-yuan-jun-xun-bao-dao-zhi-di-er-tian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/521aceb7670c494ccc000445"
+  },
+  {
+    "slug": "ge-wu-shu-yuan-xin-sheng-jun-xun-shi-shi-zhuan-bo-di-yi-dan",
+    "title": "格物书院新生军训-实时转播第一弹！",
+    "type": "yxtimes",
+    "date": "2013.8.26",
+    "contentFile": "ge-wu-shu-yuan-xin-sheng-jun-xun-shi-shi-zhuan-bo-di-yi-dan.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/521abc40670c498cde00040e"
+  },
+  {
+    "slug": "yi-shu-ke-cheng-shou-ce",
+    "title": "艺术课程手册",
+    "type": "yxtimes",
+    "date": "2013.8.26",
+    "contentFile": "yi-shu-ke-cheng-shou-ce.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/521a2a38670c499bc60003a6"
+  },
+  {
+    "slug": "sheng-li-zai-qian-fang-wo-men-zai-lu-shang-yi-gao-wei-bi-mian-pian-jian-mei-you-tian-jia-li-zheng",
+    "title": "胜利在前方，我们在路上（一稿，为避免偏见没有添加例证）",
+    "type": "yxtimes",
+    "date": "2013.8.28",
+    "contentFile": "sheng-li-zai-qian-fang-wo-men-zai-lu-shang-yi-gao-wei-bi-mian-pian-jian-mei-you-tian-jia-li-zheng.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/521de9fa670c49ae3c0005cf"
+  },
+  {
+    "slug": "man-gu-na-xie-qi-qi-guai-guai-de-mei-wei",
+    "title": "曼谷，那些奇奇怪怪的美味",
+    "type": "yxtimes",
+    "date": "2013.9.2",
+    "contentFile": "man-gu-na-xie-qi-qi-guai-guai-de-mei-wei.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52246e76670c499bc60006b5"
+  },
+  {
+    "slug": "han-ya-gao-zhong-xiang-mu-chen-hui-fa-yan-gao",
+    "title": "韩亚高中项目晨会发言稿",
+    "type": "yxtimes",
+    "date": "2013.9.8",
+    "contentFile": "han-ya-gao-zhong-xiang-mu-chen-hui-fa-yan-gao.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/522c517a670c494ccc0007fd"
+  },
+  {
+    "slug": "xin-xue-nian-di-yi-ci-chen-hui-jiang-hua",
+    "title": "新学年第一次晨会讲话",
+    "type": "yxtimes",
+    "date": "2013.9.9",
+    "contentFile": "xin-xue-nian-di-yi-ci-chen-hui-jiang-hua.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/522cd238670c498cde00067f"
+  },
+  {
+    "slug": "guan-yu-xue-sheng-qing-bing-jia-de-zhi-du",
+    "title": "关于学生请病假的制度",
+    "type": "yxtimes",
+    "date": "2013.9.17",
+    "contentFile": "guan-yu-xue-sheng-qing-bing-jia-de-zhi-du.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5237a16b670c499bc60006d9"
+  },
+  {
+    "slug": "xiao-yuan-wang-shi-hang-xian-zhi-ge-fang-zhen-feng-xiang-dui",
+    "title": "校园网实行限制，各方针锋相对",
+    "type": "yxtimes",
+    "date": "2013.9.18",
+    "contentFile": "xiao-yuan-wang-shi-hang-xian-zhi-ge-fang-zhen-feng-xiang-dui.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52388129670c490baa00000b"
+  },
+  {
+    "slug": "xue-xiao-zhi-du-tao-lun-guan-yu-xiao-yuan-chu-ru-men-zhi-du",
+    "title": "【学校制度讨论】关于校园出入门制度",
+    "type": "yxtimes",
+    "date": "2013.9.19",
+    "contentFile": "xue-xiao-zhi-du-tao-lun-guan-yu-xiao-yuan-chu-ru-men-zhi-du.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523b046c670c499bc60006fd"
+  },
+  {
+    "slug": "lun-chu-ru-xiao-men-zhi-du-de-hao-huai",
+    "title": "论出入校门制度的好坏",
+    "type": "yxtimes",
+    "date": "2013.9.19",
+    "contentFile": "lun-chu-ru-xiao-men-zhi-du-de-hao-huai.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523ac2c3670c494ccc00081b"
+  },
+  {
+    "slug": "sun-yu-lei-zhuan-fang-xian-wang-shi-jiao-yu-li-nian-de-wen-ti",
+    "title": "孙玉磊专访：限网是教育理念的问题",
+    "type": "yxtimes",
+    "date": "2013.9.19",
+    "contentFile": "sun-yu-lei-zhuan-fang-xian-wang-shi-jiao-yu-li-nian-de-wen-ti.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523aabb5670c494ccc00081a"
+  },
+  {
+    "slug": "fu-zhong-xian-wang-wo-de-tai-du",
+    "title": "附中限网，我的态度",
+    "type": "yxtimes",
+    "date": "2013.9.20",
+    "contentFile": "fu-zhong-xian-wang-wo-de-tai-du.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523c6512670c490baa000032"
+  },
+  {
+    "slug": "guan-yu-xue-sheng-zai-xiao-shi-fou-xu-yao-dian-nao-de-wen-ti-lai-zi-jia-chang",
+    "title": "关于学生在校是否需要电脑的问题 --来自家长",
+    "type": "yxtimes",
+    "date": "2013.9.21",
+    "contentFile": "guan-yu-xue-sheng-zai-xiao-shi-fou-xu-yao-dian-nao-de-wen-ti-lai-zi-jia-chang.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523dbe0e670c49ae3c000921"
+  },
+  {
+    "slug": "cong-chu-zhong-bu-lao-shi-he-gao-zhong-sheng-jiao-du-kan-xian-wang",
+    "title": "从初中部老师和高中生角度看限网",
+    "type": "yxtimes",
+    "date": "2013.9.21",
+    "contentFile": "cong-chu-zhong-bu-lao-shi-he-gao-zhong-sheng-jiao-du-kan-xian-wang.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523da1e9670c494ccc000844"
+  },
+  {
+    "slug": "guan-yu-xian-zhi-wang-luo-de-zhong-shuo-fen-yun",
+    "title": "关于限制网络的众说纷纭",
+    "type": "yxtimes",
+    "date": "2013.9.21",
+    "contentFile": "guan-yu-xian-zhi-wang-luo-de-zhong-shuo-fen-yun.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523d9bef670c490baa000041"
+  },
+  {
+    "slug": "wu-ji-zhe-tan-wang-luo-yu-jiao-yu-li-nian",
+    "title": "无羁者谈——网络与教育理念",
+    "type": "yxtimes",
+    "date": "2013.9.21",
+    "contentFile": "wu-ji-zhe-tan-wang-luo-yu-jiao-yu-li-nian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523d9438670c494ccc000836"
+  },
+  {
+    "slug": "xue-xiao-jin-hang-xian-wang-he-he",
+    "title": "学校进行限网，呵呵",
+    "type": "yxtimes",
+    "date": "2013.9.21",
+    "contentFile": "xue-xiao-jin-hang-xian-wang-he-he.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523d8ab1670c49ae3c000919"
+  },
+  {
+    "slug": "zong-yao-you-min-zhong-jiao-du-de-yi-jian-xue-xiao-xian-wang-zhi-chi-huan-shi-huan-shi-fan-dui",
+    "title": "【总要有民众角度的意见】学校限网，支持还是还是反对？",
+    "type": "yxtimes",
+    "date": "2013.9.21",
+    "contentFile": "zong-yao-you-min-zhong-jiao-du-de-yi-jian-xue-xiao-xian-wang-zhi-chi-huan-shi-huan-shi-fan-dui.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523d88c7670c490baa000040"
+  },
+  {
+    "slug": "qiang-nei-de-zhong-guo-gao-xiao-jiu-jing-shao-le-shi-mo",
+    "title": "墙内的中国高校究竟少了什么？",
+    "type": "yxtimes",
+    "date": "2013.9.21",
+    "contentFile": "qiang-nei-de-zhong-guo-gao-xiao-jiu-jing-shao-le-shi-mo.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523d5c74670c494ccc000835"
+  },
+  {
+    "slug": "na-xie-gai-bian-shi-jie-de-ke-xue-shao-nian",
+    "title": "那些改变世界的科学少年",
+    "type": "yxtimes",
+    "date": "2013.9.21",
+    "contentFile": "na-xie-gai-bian-shi-jie-de-ke-xue-shao-nian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523d5bf2670c499bc600071a"
+  },
+  {
+    "slug": "guan-yu-da-jia-dui-xue-xiao-zhi-du-tao-lun-de-tai-du",
+    "title": "关于大家对学校制度讨论的态度",
+    "type": "yxtimes",
+    "date": "2013.9.22",
+    "contentFile": "guan-yu-da-jia-dui-xue-xiao-zhi-du-tao-lun-de-tai-du.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523eea5a670c490baa00005b"
+  },
+  {
+    "slug": "didyouknow10-50",
+    "title": "Did you know? 1.0-5.0",
+    "type": "yxtimes",
+    "date": "2013.9.22",
+    "contentFile": "didyouknow10-50.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523e8cf4670c49ae3c000926"
+  },
+  {
+    "slug": "fan-zheng-shi-gen-xian-wang-you-guan-jiu-dui-le",
+    "title": "反正是跟限网有关就对了",
+    "type": "yxtimes",
+    "date": "2013.9.22",
+    "contentFile": "fan-zheng-shi-gen-xian-wang-you-guan-jiu-dui-le.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523e2b7f670c490baa00004c"
+  },
+  {
+    "slug": "peng-zhuang-xiao-yuan-wang-luo-xian-zhi-he-qu-he-cong",
+    "title": "碰撞：校园网络限制何去何从？",
+    "type": "yxtimes",
+    "date": "2013.9.22",
+    "contentFile": "peng-zhuang-xiao-yuan-wang-luo-xian-zhi-he-qu-he-cong.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523e2894670c499bc6000730"
+  },
+  {
+    "slug": "informationrevolution",
+    "title": "Information R_evolution",
+    "type": "yxtimes",
+    "date": "2013.9.23",
+    "contentFile": "informationrevolution.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523ff377670c49ae3c00093e"
+  },
+  {
+    "slug": "avisionofstudentstoday",
+    "title": "A Vision of Students Today",
+    "type": "yxtimes",
+    "date": "2013.9.23",
+    "contentFile": "avisionofstudentstoday.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/523f77ab670c499bc6000740"
+  },
+  {
+    "slug": "wei-shi-mo-zhang-hao-shang-wang-shi-jian-da-bu-dao-gui-ding-rang-wo-men-tuan-jie-qi-lai",
+    "title": "为什么账号上网时间达不到规定【让我们团结起来",
+    "type": "yxtimes",
+    "date": "2013.9.24",
+    "contentFile": "wei-shi-mo-zhang-hao-shang-wang-shi-jian-da-bu-dao-gui-ding-rang-wo-men-tuan-jie-qi-lai.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52413dd3670c490baa000071"
+  },
+  {
+    "slug": "yuan-bo-dao-biao-pei-wei-he-an-zhi-hang-zhi-jiao-shi-xin-gai-you-shi-tian-xia-yi-da-chao",
+    "title": "元博道“标配”为何安置行知 教室新改又是“天下一大抄”",
+    "type": "yxtimes",
+    "date": "2013.9.25",
+    "contentFile": "yuan-bo-dao-biao-pei-wei-he-an-zhi-hang-zhi-jiao-shi-xin-gai-you-shi-tian-xia-yi-da-chao.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5242f818670c494ccc000873"
+  },
+  {
+    "slug": "thevisionsofstudentstoday2011",
+    "title": "The Visions of Students Today 2011",
+    "type": "yxtimes",
+    "date": "2013.9.25",
+    "contentFile": "thevisionsofstudentstoday2011.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52424a32670c499bc600074b"
+  },
+  {
+    "slug": "avisionofk-12studentstoday",
+    "title": "A Vision of K-12 Students Today",
+    "type": "yxtimes",
+    "date": "2013.9.25",
+    "contentFile": "avisionofk-12studentstoday.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52424863670c499bc600074a"
+  },
+  {
+    "slug": "2013-nian-di-er-ci-chen-hui-jiang-hua",
+    "title": "2013年第二次晨会讲话",
+    "type": "yxtimes",
+    "date": "2013.9.26",
+    "contentFile": "2013-nian-di-er-ci-chen-hui-jiang-hua.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5243fa68670c490baa000081"
+  },
+  {
+    "slug": "shu-yuan-bei-wei-he-bo-ya-shu-yuan-ke-yi-shang-liang-ge-gao-san-qiu-shuo-fa",
+    "title": "书院杯：为何博雅书院可以上两个高三？（求说法）",
+    "type": "yxtimes",
+    "date": "2013.9.27",
+    "contentFile": "shu-yuan-bei-wei-he-bo-ya-shu-yuan-ke-yi-shang-liang-ge-gao-san-qiu-shuo-fa.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5245891c670c499bc600075e"
+  },
+  {
+    "slug": "luo-bo-te-yi-shi-gui-ze-jing-jian-ban",
+    "title": "罗伯特议事规则精简版",
+    "type": "yxtimes",
+    "date": "2013.9.28",
+    "contentFile": "luo-bo-te-yi-shi-gui-ze-jing-jian-ban.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52461dee670c490baa000097"
+  },
+  {
+    "slug": "2013-nian-di-si-ci-chen-hui-jiang-hua",
+    "title": "2013年第四次晨会讲话",
+    "type": "yxtimes",
+    "date": "2013.10.2",
+    "contentFile": "2013-nian-di-si-ci-chen-hui-jiang-hua.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/524bf0c9670c494ccc0008b7"
+  },
+  {
+    "slug": "tong-xue-men-yan-zhong-de-gong-min",
+    "title": "同学们眼中的公民",
+    "type": "yxtimes",
+    "date": "2013.10.9",
+    "contentFile": "tong-xue-men-yan-zhong-de-gong-min.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52550a19670c49ae3c0009bd"
+  },
+  {
+    "slug": "zu-qiu-shu-yuan-bei-guan-yu-zhi-zhi-shu-yuan-tong-xue-ti-chu-de-yi-yi-gei-chu-hui-ying",
+    "title": "【足球书院杯】关于致知书院同学提出的异议给出回应",
+    "type": "yxtimes",
+    "date": "2013.10.10",
+    "contentFile": "zu-qiu-shu-yuan-bei-guan-yu-zhi-zhi-shu-yuan-tong-xue-ti-chu-de-yi-yi-gei-chu-hui-ying.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52569bae670c490baa0000e6"
+  },
+  {
+    "slug": "you-guan-zi-xi-ke-de-tiao-cha-bao-gao",
+    "title": "有关自习课的调查报告",
+    "type": "yxtimes",
+    "date": "2013.10.11",
+    "contentFile": "you-guan-zi-xi-ke-de-tiao-cha-bao-gao.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52573c69670c499bc6000790"
+  },
+  {
+    "slug": "zu-qiu-shu-yuan-bei-guan-yu-bo-ya-shu-yuan-jue-sai-shang-san-ge-gao-san-de-tao-lun",
+    "title": "【足球书院杯】关于博雅书院决赛上三个高三的讨论",
+    "type": "yxtimes",
+    "date": "2013.10.13",
+    "contentFile": "zu-qiu-shu-yuan-bei-guan-yu-bo-ya-shu-yuan-jue-sai-shang-san-ge-gao-san-de-tao-lun.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/525a8130670c49dc30000001"
+  },
+  {
+    "slug": "bo-sun-yu-lei-lao-shi-guan-yu-bing-jia-kou-fen-de-lun-dian-jian-gui-miu-lun-zheng",
+    "title": "驳孙玉磊老师关于病假扣分的论点兼归谬论证",
+    "type": "yxtimes",
+    "date": "2013.10.14",
+    "contentFile": "bo-sun-yu-lei-lao-shi-guan-yu-bing-jia-kou-fen-de-lun-dian-jian-gui-miu-lun-zheng.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/525bf07c670c49dc3000000c"
+  },
+  {
+    "slug": "2013-nian-di-wu-ci-chen-hui-jiang-hua",
+    "title": "2013年第五次晨会讲话",
+    "type": "yxtimes",
+    "date": "2013.10.14",
+    "contentFile": "2013-nian-di-wu-ci-chen-hui-jiang-hua.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/525bd7f9670c49d9ed000018"
+  },
+  {
+    "slug": "jie-zhao-tao-lun-guan-yu-bing-jia-de-wen-ti",
+    "title": "接着讨论关于病假的问题……",
+    "type": "yxtimes",
+    "date": "2013.10.14",
+    "contentFile": "jie-zhao-tao-lun-guan-yu-bing-jia-de-wen-ti.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/525b7942670c49c478000008"
+  },
+  {
+    "slug": "yin-wei-que-suo-yi-kou",
+    "title": "因为缺，所以扣……",
+    "type": "yxtimes",
+    "date": "2013.10.14",
+    "contentFile": "yin-wei-que-suo-yi-kou.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/525b407e670c49dc30000004"
+  },
+  {
+    "slug": "li-dong-mei-ti-yu-ke-cheng-gai-ge-reng-xu-wan-shan",
+    "title": "李冬梅：体育课程改革仍需完善",
+    "type": "yxtimes",
+    "date": "2013.10.15",
+    "contentFile": "li-dong-mei-ti-yu-ke-cheng-gai-ge-reng-xu-wan-shan.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/525d37d3670c49c478000034"
+  },
+  {
+    "slug": "bo-han-dong-lao-shi-guan-yu-kao-qin-zhi-du-de-jian-yi",
+    "title": "驳韩冬老师关于考勤制度的建议",
+    "type": "yxtimes",
+    "date": "2013.10.15",
+    "contentFile": "bo-han-dong-lao-shi-guan-yu-kao-qin-zhi-du-de-jian-yi.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/525cd519670c493a5900002e"
+  },
+  {
+    "slug": "guan-yu-ci-ci-tou-piao",
+    "title": "关于此次投票",
+    "type": "yxtimes",
+    "date": "2013.10.22",
+    "contentFile": "guan-yu-ci-ci-tou-piao.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52667816670c49d9ed00006a"
+  },
+  {
+    "slug": "yuan-tian-peng-yi-shi-gui-ze-gong-zuo-shi-zai-wo-xiao-jin-hang-jiang-zuo-pei-xun",
+    "title": "袁天鹏议事规则工作室在我校进行讲座培训",
+    "type": "yxtimes",
+    "date": "2013.11.3",
+    "contentFile": "yuan-tian-peng-yi-shi-gui-ze-gong-zuo-shi-zai-wo-xiao-jin-hang-jiang-zuo-pei-xun.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52760171670c49e6c4000002"
+  },
+  {
+    "slug": "gong-gong-she-shi-na-dian-shi",
+    "title": "公共设施那点事",
+    "type": "yxtimes",
+    "date": "2013.11.13",
+    "contentFile": "gong-gong-she-shi-na-dian-shi.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52838c95670c49a176000008"
+  },
+  {
+    "slug": "peer-shi-jian",
+    "title": "peer事件",
+    "type": "yxtimes",
+    "date": "2013.11.18",
+    "contentFile": "peer-shi-jian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5289c781670c49922f00000b"
+  },
+  {
+    "slug": "zai-jian-le-qian-nian-qiu-chang-di-shi-er-zhou",
+    "title": "【再见了，千年球场】第十二周",
+    "type": "yxtimes",
+    "date": "2013.12.2",
+    "contentFile": "zai-jian-le-qian-nian-qiu-chang-di-shi-er-zhou.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/529ca620670c49c556000002"
+  },
+  {
+    "slug": "gong-gong-she-shi-zhi-dao-bei-da-shang-ti-yu-ke-de-gong-jiao-zhuan-xian-zhi-jie-bu-song",
+    "title": "公共设施之到北大上体育课的公交专线只接不送",
+    "type": "yxtimes",
+    "date": "2013.12.2",
+    "contentFile": "gong-gong-she-shi-zhi-dao-bei-da-shang-ti-yu-ke-de-gong-jiao-zhuan-xian-zhi-jie-bu-song.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/529c70ba670c49c556000001"
+  },
+  {
+    "slug": "dao-er-dun-shu-yuan-dui-yu-bing-jia-zhi-du-cai-jue-de-kang-yi",
+    "title": "道尔顿书院对于病假制度裁决的抗议",
+    "type": "yxtimes",
+    "date": "2013.12.9",
+    "contentFile": "dao-er-dun-shu-yuan-dui-yu-bing-jia-zhi-du-cai-jue-de-kang-yi.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52a55779670c49c556000004"
+  },
+  {
+    "slug": "xian-reng-shi-tou-zai-guo-he-ying-yu-xuan-xiu-mo-kuai-ke-cheng-gai-ge",
+    "title": "先扔石头再过河 ——英语选修模块课程改革",
+    "type": "yxtimes",
+    "date": "2013.12.15",
+    "contentFile": "xian-reng-shi-tou-zai-guo-he-ying-yu-xuan-xiu-mo-kuai-ke-cheng-gai-ge.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52adab52670c4990ca000009"
+  },
+  {
+    "slug": "you-ding-jin-hao-shi-jian-dao-xiao-yuan-gong-gong-she-shi-de-guan-li",
+    "title": "由丁锦昊事件到校园公共设施的管理",
+    "type": "yxtimes",
+    "date": "2013.12.24",
+    "contentFile": "you-ding-jin-hao-shi-jian-dao-xiao-yuan-gong-gong-she-shi-de-guan-li.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52b94ba1670c49788b000001"
+  },
+  {
+    "slug": "fei-de-xian-diu-dong-xi-zai-kao-lu-an-zhuang-she-xiang-tou",
+    "title": "非得先丢东西，再考虑安装摄像头？",
+    "type": "yxtimes",
+    "date": "2014.1.8",
+    "contentFile": "fei-de-xian-diu-dong-xi-zai-kao-lu-an-zhuang-she-xiang-tou.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52cc2d09670c49bb0a000004"
+  },
+  {
+    "slug": "wu-bo-qian-yi-ge-guan-yu-mei-li-yu-xi-wang-de-gu-shi-dui-dao-er-dun-shu-yuan-bian-ju-de-cai-fang",
+    "title": "吴博谦：一个关于美丽与希望的故事——对道尔顿书院编剧的采访",
+    "type": "yxtimes",
+    "date": "2014.1.20",
+    "contentFile": "wu-bo-qian-yi-ge-guan-yu-mei-li-yu-xi-wang-de-gu-shi-dui-dao-er-dun-shu-yuan-bian-ju-de-cai-fang.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52dd0850670c49b77900000d"
+  },
+  {
+    "slug": "yin-xiang-fen-lan",
+    "title": "印象芬兰",
+    "type": "yxtimes",
+    "date": "2014.1.28",
+    "contentFile": "yin-xiang-fen-lan.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52e7cf10670c499fac00000f"
+  },
+  {
+    "slug": "fen-lan-luo-su-gao-zhong-chu-fang-zong-jie",
+    "title": "芬兰罗素高中出访总结",
+    "type": "yxtimes",
+    "date": "2014.1.28",
+    "contentFile": "fen-lan-luo-su-gao-zhong-chu-fang-zong-jie.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/52e73db6670c499fac00000b"
+  },
+  {
+    "slug": "xiao-nei-she-hui-ping-bei-da-fu-zhong-wu-mai-ting-ke-shi-jian",
+    "title": "校内、社会评“北大附中雾霾停课”事件",
+    "type": "yxtimes",
+    "date": "2014.2.25",
+    "contentFile": "xiao-nei-she-hui-ping-bei-da-fu-zhong-wu-mai-ting-ke-shi-jian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/530caa05670c49010c000021"
+  },
+  {
+    "slug": "wu-mai-he-liang-ge-wo-men-bu-yuan-si-kao-de-wen-ti",
+    "title": "雾霾和两个我们不愿思考的问题",
+    "type": "yxtimes",
+    "date": "2014.2.25",
+    "contentFile": "wu-mai-he-liang-ge-wo-men-bu-yuan-si-kao-de-wen-ti.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/530ca80c670c49010c00001f"
+  },
+  {
+    "slug": "bei-wu-jie-de-ting-ke-quan-fang-wei-huan-yuan-ting-ke-zhen-xiang",
+    "title": "被误解的停课——全方位还原停课真相",
+    "type": "yxtimes",
+    "date": "2014.2.26",
+    "contentFile": "bei-wu-jie-de-ting-ke-quan-fang-wei-huan-yuan-ting-ke-zhen-xiang.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/530df2ed670c499ab1000021"
+  },
+  {
+    "slug": "wu-mai-xia-de-fu-zhong",
+    "title": "雾霾下的附中",
+    "type": "yxtimes",
+    "date": "2014.2.26",
+    "contentFile": "wu-mai-xia-de-fu-zhong.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/530da3df670c499ab1000020"
+  },
+  {
+    "slug": "wu-mai-ting-ke-shi-jian-dui-gai-shi-jian-de-ge-ren-guan-dian-yi-ji-dui-qi-ta-ge-ren-guan-dian-de-ge-ren-guan-dian",
+    "title": "【雾霾停课事件】对该事件的个人观点以及对其他个人观点的个人观点",
+    "type": "yxtimes",
+    "date": "2014.2.26",
+    "contentFile": "wu-mai-ting-ke-shi-jian-dui-gai-shi-jian-de-ge-ren-guan-dian-yi-ji-dui-qi-ta-ge-ren-guan-dian-de-ge-ren-guan-dian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/530cbe24670c499ab100001f"
+  },
+  {
     "slug": "2014-bei-da-fu-zhong-ti-yu-guan-chai-chu-ji-lu-pian",
     "title": "北大附中体育馆拆除纪录片",
     "type": "video",
     "date": "2014.3.1",
     "contentFile": "/北大附中体育馆拆除纪录片.mp4",
     "sourceUrl": "https://v.youku.com/v_show/id_XNjc5NDk1MzAw.html"
+  },
+  {
+    "slug": "zhuan-ge-wan-ji-xu-fei-zhuan-fang-yin-xing-shi-bao-she-chang-sun-jing-wen",
+    "title": "转个弯继续飞——专访银杏时报社长孙静文",
+    "type": "yxtimes",
+    "date": "2014.3.2",
+    "contentFile": "zhuan-ge-wan-ji-xu-fei-zhuan-fang-yin-xing-shi-bao-she-chang-sun-jing-wen.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/53130efd670c492d64000001"
+  },
+  {
+    "slug": "shu-yuan-bei-kai-sai-zai-ji-tan-mi-ge-shu-yuan-zhun-bei-qing-kuang",
+    "title": "书院杯开赛在即 探秘各书院准备情况",
+    "type": "yxtimes",
+    "date": "2014.3.6",
+    "contentFile": "shu-yuan-bei-kai-sai-zai-ji-tan-mi-ge-shu-yuan-zhun-bei-qing-kuang.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/53187204670c49e3b8000008"
+  },
+  {
+    "slug": "lan-qiu-shu-yuan-bei-ge-ren-ji-shu-tong-ji-chang-gui-sai-quan-ming-xing",
+    "title": "篮球书院杯个人技术统计（常规赛、全明星）",
+    "type": "yxtimes",
+    "date": "2014.3.9",
+    "contentFile": "lan-qiu-shu-yuan-bei-ge-ren-ji-shu-tong-ji-chang-gui-sai-quan-ming-xing.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/531c4e2c670c49e3b800000b"
+  },
+  {
+    "slug": "lan-qiu-shu-yuan-bei-sai-cheng",
+    "title": "篮球书院杯赛程",
+    "type": "yxtimes",
+    "date": "2014.3.9",
+    "contentFile": "lan-qiu-shu-yuan-bei-sai-cheng.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/531c4c21670c49e828000007"
+  },
+  {
+    "slug": "nan-lan-mei-ri-bi-sai-jie-guo-ji-ji-fen-bang-chang-gui-sai-quan-ming-xing",
+    "title": "男篮每日比赛结果及积分榜（常规赛、全明星）",
+    "type": "yxtimes",
+    "date": "2014.3.10",
+    "contentFile": "nan-lan-mei-ri-bi-sai-jie-guo-ji-ji-fen-bang-chang-gui-sai-quan-ming-xing.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/531d99b6670c49e47300000e"
+  },
+  {
+    "slug": "3-yue-11-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian",
+    "title": "3月11日 书院杯篮球赛相关照片",
+    "type": "yxtimes",
+    "date": "2014.3.11",
+    "contentFile": "3-yue-11-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/531f1379670c49e3b800001c"
+  },
+  {
+    "slug": "gei-suo-you-ting-shuo-guo-dao-er-dun-de-ren",
+    "title": "给所有听说过道尔顿的人",
+    "type": "yxtimes",
+    "date": "2014.3.11",
+    "contentFile": "gei-suo-you-ting-shuo-guo-dao-er-dun-de-ren.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/531f099b670c49e3b8000019"
+  },
+  {
+    "slug": "tu-shu-guan-xin-shu-nei-rong-kuai-di-er",
+    "title": "图书馆新书内容快递（二）",
+    "type": "yxtimes",
+    "date": "2014.3.11",
+    "contentFile": "tu-shu-guan-xin-shu-nei-rong-kuai-di-er.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/531eb6a9670c49e3b8000016"
+  },
+  {
+    "slug": "lan-qiu-nu-shen-bei-hou-de-gu-shi-zhuan-fang-yuan-pei-qiu-yuan-shang-yu-xin",
+    "title": "“篮球女神”背后的故事——专访元培球员尚雨欣",
+    "type": "yxtimes",
+    "date": "2014.3.12",
+    "contentFile": "lan-qiu-nu-shen-bei-hou-de-gu-shi-zhuan-fang-yuan-pei-qiu-yuan-shang-yu-xin.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5320607a670c49f897000025"
+  },
+  {
+    "slug": "3-yue-12-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian",
+    "title": "3月12日 书院杯篮球赛相关照片",
+    "type": "yxtimes",
+    "date": "2014.3.12",
+    "contentFile": "3-yue-12-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/53206431670c49e3b8000023"
+  },
+  {
+    "slug": "3-yue-13-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian",
+    "title": "3月13日 书院杯篮球赛相关照片",
+    "type": "yxtimes",
+    "date": "2014.3.13",
+    "contentFile": "3-yue-13-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5321b88b670c49f89700002c"
+  },
+  {
+    "slug": "bei-da-fu-zhong-shu-yuan-bei-2014-lan-qiu-sai-tiao-zheng-sheng-ming",
+    "title": "北大附中书院杯（2014） 篮球赛调整声明",
+    "type": "yxtimes",
+    "date": "2014.3.13",
+    "contentFile": "bei-da-fu-zhong-shu-yuan-bei-2014-lan-qiu-sai-tiao-zheng-sheng-ming.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5321a4b3670c49e473000024"
+  },
+  {
+    "slug": "3-yue-14-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian",
+    "title": "3月14日 书院杯篮球赛相关照片",
+    "type": "yxtimes",
+    "date": "2014.3.14",
+    "contentFile": "3-yue-14-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/53230c7f670c49e828000022"
+  },
+  {
+    "slug": "3-yue-18-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian",
+    "title": "3月18日 书院杯篮球赛相关照片",
+    "type": "yxtimes",
+    "date": "2014.3.18",
+    "contentFile": "3-yue-18-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/532851d2670c49f89700004e"
+  },
+  {
+    "slug": "nu-lan-mei-ri-bi-sai-jie-guo-ji-ji-fen-bang-chang-gui-sai-quan-ming-xing",
+    "title": "女篮每日比赛结果及积分榜（常规赛、全明星）",
+    "type": "yxtimes",
+    "date": "2014.3.18",
+    "contentFile": "nu-lan-mei-ri-bi-sai-jie-guo-ji-ji-fen-bang-chang-gui-sai-quan-ming-xing.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/532832ea670c49e3b800003e"
+  },
+  {
+    "slug": "lan-qiu-shu-yuan-bei-bang-dan-de-fen-zhu-gong-lan-ban-chang-jun-jie-zhi-zhi-3-19",
+    "title": "篮球书院杯榜单（得分、助攻、篮板场均）【截止至3-19】",
+    "type": "yxtimes",
+    "date": "2014.3.19",
+    "contentFile": "lan-qiu-shu-yuan-bei-bang-dan-de-fen-zhu-gong-lan-ban-chang-jun-jie-zhi-zhi-3-19.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5329a288670c49f897000069"
+  },
+  {
+    "slug": "3-yue-19-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian",
+    "title": "3月19日 书院杯篮球赛相关照片",
+    "type": "yxtimes",
+    "date": "2014.3.19",
+    "contentFile": "3-yue-19-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5329a7e2670c49e47300007a"
+  },
+  {
+    "slug": "3-yue-20-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian",
+    "title": "3月20日 书院杯篮球赛相关照片",
+    "type": "yxtimes",
+    "date": "2014.3.20",
+    "contentFile": "3-yue-20-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/532af099670c49e47300008f"
+  },
+  {
+    "slug": "3-yue-21-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian",
+    "title": "3月21日 书院杯篮球赛相关照片",
+    "type": "yxtimes",
+    "date": "2014.3.21",
+    "contentFile": "3-yue-21-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/532c479a670c49e3b800006e"
+  },
+  {
+    "slug": "3-yue-24-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian",
+    "title": "3月24日 书院杯篮球赛相关照片",
+    "type": "yxtimes",
+    "date": "2014.3.24",
+    "contentFile": "3-yue-24-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/53303339670c49e3b8000079"
+  },
+  {
+    "slug": "shu-yuan-bei-de-fen-lan-ban-zhu-gong-bang-jie-zhi-zhi-3-26",
+    "title": "书院杯得分、篮板、助攻榜（截止至3-26）",
+    "type": "yxtimes",
+    "date": "2014.3.25",
+    "contentFile": "shu-yuan-bei-de-fen-lan-ban-zhu-gong-bang-jie-zhi-zhi-3-26.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5331a2d6670c49e82800004f"
+  },
+  {
+    "slug": "wo-men-shi-bu-shi-dong-wu-yuan-zhong-de-hou-zi-xue-xiao-can-guan-lai-bin-zhong-chu-xian-de-wen-ti",
+    "title": "我们是不是动物园中的猴子——学校参观来宾中出现的问题",
+    "type": "yxtimes",
+    "date": "2014.3.28",
+    "contentFile": "wo-men-shi-bu-shi-dong-wu-yuan-zhong-de-hou-zi-xue-xiao-can-guan-lai-bin-zhong-chu-xian-de-wen-ti.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/53353418670c497ace000001"
+  },
+  {
+    "slug": "wu-mai-dao-zhi-lan-qiu-sai-ting-sai-sai-cheng-gai-bian",
+    "title": "雾霾导致篮球赛停赛 赛程改变",
+    "type": "yxtimes",
+    "date": "2014.3.29",
+    "contentFile": "wu-mai-dao-zhi-lan-qiu-sai-ting-sai-sai-cheng-gai-bian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5336e58d670c495fd3000001"
+  },
+  {
+    "slug": "2014331-nan-zi-lan-qiu-shu-yuan-bei-cheng-yi-vs-zheng-xin",
+    "title": "2014.3.31男子篮球书院杯（诚意VS正心）",
+    "type": "yxtimes",
+    "date": "2014.3.31",
+    "contentFile": "2014331-nan-zi-lan-qiu-shu-yuan-bei-cheng-yi-vs-zheng-xin.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/53396b1b670c496579000002"
+  },
+  {
+    "slug": "4-yue-2-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian",
+    "title": "4月2日 书院杯篮球赛相关照片",
+    "type": "yxtimes",
+    "date": "2014.4.2",
+    "contentFile": "4-yue-2-ri-shu-yuan-bei-lan-qiu-sai-xiang-guan-zhao-pian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/533c0621670c49d7a500000b"
+  },
+  {
+    "slug": "chen-xu-zheng-cheng-yi-nu-lan-de-shen-mi-jiao-lian",
+    "title": "陈旭征：诚意女篮的“神秘教练”",
+    "type": "yxtimes",
+    "date": "2014.4.3",
+    "contentFile": "chen-xu-zheng-cheng-yi-nu-lan-de-shen-mi-jiao-lian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/533d58af670c49c74200000d"
+  },
+  {
+    "slug": "shu-yuan-bei-de-fen-lan-ban-zhu-gong-bang-jie-zhi-zhi-4-4",
+    "title": "书院杯得分、篮板、助攻榜（截止至4-4）",
+    "type": "yxtimes",
+    "date": "2014.4.5",
+    "contentFile": "shu-yuan-bei-de-fen-lan-ban-zhu-gong-bang-jie-zhi-zhi-4-4.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5340057e670c498274000002"
+  },
+  {
+    "slug": "zan-huan-gong-bu-quan-ming-xing-ming-dan-de-tong-zhi",
+    "title": "暂缓公布全明星名单的通知",
+    "type": "yxtimes",
+    "date": "2014.4.8",
+    "contentFile": "zan-huan-gong-bu-quan-ming-xing-ming-dan-de-tong-zhi.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/5343f910670c49047100000b"
+  },
+  {
+    "slug": "quan-ming-xing-sai-ming-dan",
+    "title": "全明星赛名单",
+    "type": "yxtimes",
+    "date": "2014.4.9",
+    "contentFile": "quan-ming-xing-sai-ming-dan.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/534535ff670c490471000011"
+  },
+  {
+    "slug": "ou-qi-hang-xue-zi-meng-nan-shen-nu-shen-tan-lan-qiu-chang-shang-de-na-san-nian",
+    "title": "欧启航、薛紫梦：男神女神谈篮球场上的那三年",
+    "type": "yxtimes",
+    "date": "2014.4.10",
+    "contentFile": "ou-qi-hang-xue-zi-meng-nan-shen-nu-shen-tan-lan-qiu-chang-shang-de-na-san-nian.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/534699c2670c496b2f000006"
+  },
+  {
+    "slug": "lan-qiu-shu-yuan-bei-ji-hou-sai-sai-cheng",
+    "title": "篮球书院杯季后赛赛程",
+    "type": "yxtimes",
+    "date": "2014.4.15",
+    "contentFile": "lan-qiu-shu-yuan-bei-ji-hou-sai-sai-cheng.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/534d3a10670c49d08c00000b"
+  },
+  {
+    "slug": "chang-gui-sai-da-shang-xiao-shang-bu-duan-qiu-yuan-zhu-yi-an-quan-wen-ti",
+    "title": "常规赛大伤小伤不断 球员注意安全问题",
+    "type": "yxtimes",
+    "date": "2014.4.15",
+    "contentFile": "chang-gui-sai-da-shang-xiao-shang-bu-duan-qiu-yuan-zhu-yi-an-quan-wen-ti.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/534d3fb0670c49d06c000003"
+  },
+  {
+    "slug": "shu-yuan-bei-ji-hou-sai-ge-ren-shu-ju-tong-ji-4-18-geng-xin",
+    "title": "书院杯季后赛个人数据统计（4-18更新）",
+    "type": "yxtimes",
+    "date": "2014.4.17",
+    "contentFile": "shu-yuan-bei-ji-hou-sai-ge-ren-shu-ju-tong-ji-4-18-geng-xin.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/534fcc84670c49542e000012"
+  },
+  {
+    "slug": "nu-lan-ji-hou-sai-mei-ri-bi-sai-jie-guo-4-17-geng-xin",
+    "title": "女篮季后赛每日比赛结果（4-17更新）",
+    "type": "yxtimes",
+    "date": "2014.4.17",
+    "contentFile": "nu-lan-ji-hou-sai-mei-ri-bi-sai-jie-guo-4-17-geng-xin.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/534fcbe5670c492473000004"
+  },
+  {
+    "slug": "nan-lan-ji-hou-sai-mei-ri-bi-sai-jie-guo-4-18-geng-xin",
+    "title": "男篮季后赛每日比赛结果（4-18更新）",
+    "type": "yxtimes",
+    "date": "2014.4.18",
+    "contentFile": "nan-lan-ji-hou-sai-mei-ri-bi-sai-jie-guo-4-18-geng-xin.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/53511b4c670c49d06c000010"
+  },
+  {
+    "slug": "shu-yuan-bei-chang-gui-sai-de-fen-lan-ban-zhu-gong-bang-zui-zhong-ban",
+    "title": "书院杯常规赛得分、篮板、助攻榜（最终版）",
+    "type": "yxtimes",
+    "date": "2014.4.19",
+    "contentFile": "shu-yuan-bei-chang-gui-sai-de-fen-lan-ban-zhu-gong-bang-zui-zhong-ban.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/53526e44670c497b28000002"
+  },
+  {
+    "slug": "xiao-yuan-kai-fang-zhong-sheng-shuo",
+    "title": "校园开放众生说",
+    "type": "yxtimes",
+    "date": "2014.4.21",
+    "contentFile": "xiao-yuan-kai-fang-zhong-sheng-shuo.html",
+    "sourceUrl": "https://yx.bdfz.net/articles/53550a39670c49e52f00000f"
   },
   {
     "slug": "bei-yi-wang-de-gu-shi-xi-lie-nu-shen-nu-shen",

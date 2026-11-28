@@ -28,13 +28,13 @@ Topic {
 ```
 
 ### 资料 (Resource)
-以独立页面存档的资料：公众号文章转存、视频、文件（PDF 等）、网页等。可被引用，也可引用别人。日期可选。
+以独立页面存档的资料：公众号文章转存、银杏时报历史文章、视频、文件（PDF 等）、网页等。可被引用，也可引用别人。日期可选。
 
 ```
 Resource {
   slug: string            // URL 标识
   title: string           // 标题
-  type: 'article' | 'webpage' | 'video' | 'file'   // 资料形式
+  type: 'yxtimes' | 'article' | 'webpage' | 'video' | 'file'   // 资料形式
   date?: string           // 可选时间，如 "2023.8.10"
   sourceUrl?: string      // 可选原始出处链接（公众号/B站/网盘等）
   contentFile?: string    // 可选正文 HTML；file 类型时为 PDF 等文件的根路径
@@ -42,6 +42,8 @@ Resource {
   yqid?: string           // 语雀原始 slug，用于去重
 }
 ```
+
+`yxtimes` 类型资料的栏目、作者、时期与封面图直接写在正文 HTML 开头，不占用元数据字段。
 
 ### 引用 (Reference)
 条目内容中通过 wiki 语法引用其他条目，构建时自动计算反向索引（backlinks）。

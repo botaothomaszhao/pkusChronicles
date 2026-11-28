@@ -496,3 +496,56 @@
     text-align: center
 }
 
+/* 银杏时报存档文章 */
+.yxtimes-meta {
+    margin: 1.5em 0
+}
+
+.yxtimes-cover {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1em
+}
+
+.yxtimes-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em 1.2em;
+    color: #666;
+    font-size: 14px;
+    margin: 0
+}
+
+.yxtimes-body img {
+    max-width: 100%;
+    height: auto
+}
+
+.yxtimes-comments {
+    margin-top: 2.5em;
+    padding-top: 1em;
+    border-top: 1px solid #e7e9e8
+}
+
+.yxtimes-comment {
+    margin: 1.2em 0
+}
+
+.yxtimes-comment-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1em;
+    color: #8c8c8c;
+    font-size: 13px
+}
+
+.yxtimes-comment-text {
+    margin-top: 0.3em
+}
+
+.yxtimes-comment-text p {
+    margin: 0.4em 0;
+    white-space: pre-line
+}
+
