@@ -169,10 +169,10 @@
   },
   {
     "yqid": "eazvwzovzz5l2i0m",
-    "slug": "2018-subit-she-tuan-zu-jian-bing-jie-guan-yammer-she-qu-guan-li-shi-jian-dai-kao",
-    "title": "SubIT 社团组建并接管 Yammer 社区管理（时间待考）",
+    "slug": "2018-subit-she-tuan-jie-guan-yammer-she-qu-guan-li-shi-jian-dai-kao",
+    "title": "SubIT 社团接管 Yammer 社区管理（时间待考）",
     "date": "2018",
-    "contentFile": "2018-subit-she-tuan-zu-jian-bing-jie-guan-yammer-she-qu-guan-li-shi-jian-dai-kao.html"
+    "contentFile": "2018-subit-she-tuan-jie-guan-yammer-she-qu-guan-li-shi-jian-dai-kao.html"
   },
   {
     "slug": "2018-xiao-yuan-jing-guan-gai-zao-wan-cheng",
@@ -232,10 +232,10 @@
   },
   {
     "yqid": "wfz9zodg3qctn7mg",
-    "slug": "2021-dian-zi-she-bei-zheng-ce",
-    "title": "电子设备政策",
-    "date": "2021.8",
-    "contentFile": "2021-dian-zi-she-bei-zheng-ce.html"
+    "slug": "2021-dian-zi-she-bei-zheng-ce-nian-fen-wei-que-ren",
+    "title": "电子设备政策（年份未确认）",
+    "date": "2021.8?",
+    "contentFile": "2021-dian-zi-she-bei-zheng-ce-nian-fen-wei-que-ren.html"
   },
   {
     "yqid": "nzgl30yyo44ugu5u",
@@ -376,5 +376,26 @@
     "title": "东墙拆除（老照片待补）",
     "date": "2026.8.16",
     "contentFile": "2026-dong-qiang-chai-chu-lao-zhao-pian-dai-bu.html"
+  },
+  {
+    "yqid": "ge3rpi87s9s1dqe9",
+    "slug": "2020-xi-lou-xi-ce-da-ting-wen-hua-qiang-hai-bao-geng-huan-dai-wan-shan",
+    "title": "西楼西侧大厅文化墙海报更换（待完善）",
+    "date": "2020?",
+    "contentFile": "2020-xi-lou-xi-ce-da-ting-wen-hua-qiang-hai-bao-geng-huan-dai-wan-shan.html"
+  },
+  {
+    "yqid": "tt5pyzadv8mgz3iu",
+    "slug": "2012-cheng-li-di-qi-dan-yuan",
+    "title": "成立第七单元",
+    "date": "2012",
+    "contentFile": "2012-cheng-li-di-qi-dan-yuan.html"
+  },
+  {
+    "yqid": "xlhm8wgmg60uf5yt",
+    "slug": "2014-shu-yuan-geng-ming-bing-tuo-li-xue-yuan",
+    "title": "书院更名并脱离学院",
+    "date": "2014",
+    "contentFile": "2014-shu-yuan-geng-ming-bing-tuo-li-xue-yuan.html"
   }
 ]

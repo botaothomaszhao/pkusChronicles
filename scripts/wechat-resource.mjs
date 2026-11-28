@@ -105,12 +105,14 @@ function detectImageExt(buffer) {
  * - 相对路径（/img?u=<encoded> 兜底代理）：拼上 WX_BASE_URL 下载，realUrl 为解码后的原始 CDN URL。
  */
 function resolveImageSrc(src) {
-  const isRelative = src.startsWith('/');
-  const downloadUrl = isRelative ? `${WX_BASE_URL}${src}` : src;
+  // 属性值里的 &amp; 需还原，否则代理签名参数解析失败（403）
+  const cleanSrc = src.replaceAll('&amp;', '&');
+  const isRelative = cleanSrc.startsWith('/');
+  const downloadUrl = isRelative ? `${WX_BASE_URL}${cleanSrc}` : cleanSrc;
 
-  let realUrl = src;
+  let realUrl = cleanSrc;
   try {
-    const parsed = new URL(src, WX_BASE_URL);
+    const parsed = new URL(cleanSrc, WX_BASE_URL);
     if (isRelative && parsed.pathname.split('/').pop() === 'img') {
       const encoded = parsed.searchParams.get('u');
       if (encoded) realUrl = decodeURIComponent(encoded);
