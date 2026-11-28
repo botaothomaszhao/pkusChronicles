@@ -9,6 +9,15 @@ const typeLabels: Record<string, string> = {
   video: '视频',
   file: '文档',
 };
+
+const typeOptions = Object.entries(typeLabels)
+  .filter(([value]) => resources.some((r) => r.type === value))
+  .map(([value, label]) => ({ value, label }));
+
+const toIsoDate = (date?: string) =>
+  date?.replace(/(\d+)\.(\d+)\.(\d+)/, (_, y, m, d) => `${y}-${m.padStart(2, '0')}-${d.padStart(2, '0')}`);
+
+const items = resources.map((r) => ({ ...r, isoDate: toIsoDate(r.date) }));
 ---
 
 <BaseLayout title="资料保存">
@@ -18,16 +27,169 @@ const typeLabels: Record<string, string> = {
     <p>仅作为历史资料保存，如有侵权请联系管理员。</p>
     <p>微信公众号和银杏时报存档使用了 © Suen 的 <a href="https://wx.bdfz.net/" target="_blank" rel="noopener">微信存档</a> <a href="https://yx.bdfz.net/" target="_blank" rel="noopener">银杏时报</a> · <a href="https://bdfz.net" target="_blank" rel="noopener">bdfz.net</a></p>
   </div>
-  {resources.map((resource) => (
-    <article>
-      {resource.date && <time>{resource.date}</time>}
-      <a href={`/resource/${resource.slug}`}>{resource.title}</a>
-      <span class="type-badge">{typeLabels[resource.type] ?? resource.type}</span>
+  <div class="filters">
+    <details class="type-filter">
+      <summary id="type-summary">全部类型</summary>
+      <div class="type-panel">
+        {typeOptions.map((t) => (
+          <label>
+            <input type="checkbox" value={t.value} data-label={t.label} />
+            {t.label}
+          </label>
+        ))}
+      </div>
+    </details>
+    <label class="range-label">
+      日期
+      <input type="date" id="filter-date-from" aria-label="起始日期" />
+      至
+      <input type="date" id="filter-date-to" aria-label="结束日期" />
+    </label>
+    <span class="filter-meta">共 <span id="filter-count">{resources.length}</span> 条</span>
+  </div>
+  {items.map((item) => (
+    <article class="resource-item" data-type={item.type} data-date={item.isoDate}>
+      {item.date && <time>{item.date}</time>}
+      <a href={`/resource/${item.slug}`}>{item.title}</a>
+      <span class="type-badge">{typeLabels[item.type] ?? item.type}</span>
     </article>
   ))}
+  <p class="filter-empty" id="filter-empty" hidden>没有符合条件的资料。</p>
 </BaseLayout>
 
+<script is:inline>
+  (() => {
+    const typeFilter = document.querySelector('.type-filter');
+    const typeSummary = document.getElementById('type-summary');
+    const typeBoxes = document.querySelectorAll('.type-panel input[type="checkbox"]');
+    const dateFrom = document.getElementById('filter-date-from');
+    const dateTo = document.getElementById('filter-date-to');
+    const items = document.querySelectorAll('.resource-item');
+    const count = document.getElementById('filter-count');
+    const empty = document.getElementById('filter-empty');
+
+    const apply = () => {
+      const types = [...typeBoxes].filter((box) => box.checked).map((box) => box.value);
+      const from = dateFrom.value;
+      const to = dateTo.value;
+      let shown = 0;
+      for (const item of items) {
+        const date = item.dataset.date;
+        const match =
+          (types.length === 0 || types.includes(item.dataset.type)) &&
+          (!from || (date && date >= from)) &&
+          (!to || (date && date <= to));
+        item.hidden = !match;
+        if (match) shown++;
+      }
+      count.textContent = shown;
+      empty.hidden = shown > 0;
+    };
+
+    typeBoxes.forEach((box) => {
+      box.addEventListener('change', () => {
+        const labels = [...typeBoxes].filter((b) => b.checked).map((b) => b.dataset.label);
+        typeSummary.textContent = labels.length ? labels.join('、') : '全部类型';
+        apply();
+      });
+    });
+    dateFrom.addEventListener('change', apply);
+    dateTo.addEventListener('change', apply);
+
+    document.addEventListener('click', (event) => {
+      if (typeFilter.open && !typeFilter.contains(event.target)) typeFilter.open = false;
+    });
+  })();
+</script>
+
 <style>
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6em 1.2em;
+    margin: 1.2em 0;
+  }
+
+  .type-filter {
+    position: relative;
+  }
+
+  .type-filter summary {
+    font-size: 14px;
+    color: #585a5a;
+    border: 1px solid #d8dad9;
+    border-radius: 3px;
+    padding: 2px 22px 2px 8px;
+    cursor: pointer;
+    list-style: none;
+    background: transparent;
+    position: relative;
+  }
+
+  .type-filter summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .type-filter summary::after {
+    content: '▾';
+    position: absolute;
+    right: 7px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 11px;
+    color: #8c8c8c;
+  }
+
+  .type-panel {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    z-index: 10;
+    min-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 6px 10px;
+    background: #fff;
+    border: 1px solid #d8dad9;
+    border-radius: 3px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    white-space: nowrap;
+  }
+
+  .type-panel label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #262626;
+    cursor: pointer;
+    padding: 2px 0;
+  }
+
+  .type-panel input {
+    margin: 0;
+    accent-color: #585a5a;
+  }
+
+  .range-label,
+  .filter-meta {
+    color: #8c8c8c;
+    font-size: 14px;
+  }
+
+  .range-label input {
+    font: inherit;
+    font-size: 13px;
+    color: #262626;
+    padding: 1px 2px;
+  }
+
+  .filter-empty {
+    color: #8c8c8c;
+  }
+
   .type-badge {
     color: #8c8c8c;
     font-size: 13px;

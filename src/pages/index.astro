@@ -1,6 +1,19 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import entries from '../data/entries.json';
+
+const toIsoDate = (date: string, edge: 'start' | 'end') => {
+  const [y, m = edge === 'start' ? '01' : '12', d = edge === 'start' ? '01' : '31'] = date
+    .replace(/\?/g, '')
+    .split('.');
+  return `${y}-${m.padStart(2, '0')}-${d.padStart(2, '0')}`;
+};
+
+const items = entries.map((entry) => ({
+  ...entry,
+  dateFrom: toIsoDate(entry.date, 'start'),
+  dateTo: toIsoDate(entry.date, 'end'),
+}));
 ---
 
 <BaseLayout title="时间线">
@@ -13,12 +26,77 @@ import entries from '../data/entries.json';
     <p>联系方式：<a href="mailto:contact@pkuschronicles.com">contact@pkuschronicles.com</a></p>
     <p>项目地址：<a href="https://github.com/botaothomaszhao/pkusChronicles">Github</a></p>
   </div>
+  <div class="filters">
+    <label class="range-label">
+      日期
+      <input type="date" id="filter-date-from" aria-label="起始日期" />
+      至
+      <input type="date" id="filter-date-to" aria-label="结束日期" />
+    </label>
+    <span class="filter-meta">共 <span id="filter-count">{entries.length}</span> 条</span>
+  </div>
   {
-    entries.map((entry) => (
-      <article>
-        <time>{entry.date}</time>
-        <a href={`/entry/${entry.slug}`}>{entry.title}</a>
+    items.map((item) => (
+      <article class="timeline-item" data-date-from={item.dateFrom} data-date-to={item.dateTo}>
+        <time>{item.date}</time>
+        <a href={`/entry/${item.slug}`}>{item.title}</a>
       </article>
     ))
   }
+  <p class="filter-empty" id="filter-empty" hidden>没有符合条件的条目。</p>
 </BaseLayout>
+
+<script is:inline>
+  (() => {
+    const dateFrom = document.getElementById('filter-date-from');
+    const dateTo = document.getElementById('filter-date-to');
+    const items = document.querySelectorAll('.timeline-item');
+    const count = document.getElementById('filter-count');
+    const empty = document.getElementById('filter-empty');
+
+    const apply = () => {
+      const from = dateFrom.value;
+      const to = dateTo.value;
+      let shown = 0;
+      for (const item of items) {
+        const match =
+          (!from || item.dataset.dateTo >= from) &&
+          (!to || item.dataset.dateFrom <= to);
+        item.hidden = !match;
+        if (match) shown++;
+      }
+      count.textContent = shown;
+      empty.hidden = shown > 0;
+    };
+
+    dateFrom.addEventListener('change', apply);
+    dateTo.addEventListener('change', apply);
+  })();
+</script>
+
+<style>
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6em 1.2em;
+    margin: 1.2em 0;
+  }
+
+  .range-label,
+  .filter-meta {
+    color: #8c8c8c;
+    font-size: 14px;
+  }
+
+  .range-label input {
+    font: inherit;
+    font-size: 13px;
+    color: #262626;
+    padding: 1px 2px;
+  }
+
+  .filter-empty {
+    color: #8c8c8c;
+  }
+</style>
