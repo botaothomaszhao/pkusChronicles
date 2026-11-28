@@ -33,6 +33,9 @@ npm run deploy                                    # build + r2-deploy + wrangler
 - `src/content/entries/*.html` — 条目正文（纯 HTML，非 Markdown）
 - `src/content/topics/*.html` — 专题说明（纯 HTML）
 - `src/lib/backlinks.ts` — 构建时反向引用计算（统计 entry / topics / resources 正文 HTML 中的站内链接）
+- `src/lib/search.ts` — 搜索匹配、高亮与年份提取（构建端与浏览器共用）
+- `src/lib/search-index.ts` — 构建时从条目、专题、资料正文 HTML 生成搜索索引（剔除样式与脚本）
+- `src/pages/search.astro` / `src/pages/search/index.json.ts` — 站内搜索页与索引输出（索引仅搜索页按需加载）
 - `scripts/yuque-import.mjs` — 从语雀导出目录导入条目，自动下载图片到 `public/` 根并替换 HTML 中的 src；`resource` 前缀导入为资料条目
 - `scripts/process-html.mjs` — HTML 处理管线（图片下载到 `public/` 根、微信文章链接转资源页、脚注等其他转换），被 `yuque-import.mjs` 调用，也可独立运行
 - `scripts/wechat-resource.mjs` — 微信公众文章链接处理（调用 wx.bdfz.net API 转存为资源页），被 `process-html.mjs` 调用；转存时下载的图片以 src 的确定性 hash 命名并自带白名单后缀（pathname 扩展名 > `wx_fmt` > magic bytes），避免不同图尾段同名（如 `/640`）或产生无后缀文件
@@ -60,6 +63,7 @@ npm run deploy                                    # build + r2-deploy + wrangler
 - `Entry`: slug, title, date, contentFile, yqid
 - `Topic`: slug, title, descriptionFile, entries[]
 - `Resource`: slug, title, type('yxtimes'|'article'|'webpage'|'video'|'file'), date?, sourceUrl?, contentFile?, description?, yqid?
+- `SearchDoc`: type, slug, title, date?, year?, text — 构建时从三类内容生成的搜索索引，不落盘
 - 时间线顺序 = entries.json 数组顺序（不依赖 date 字段）
 - 资料保存页顺序 = resources.json 数组顺序（有 date 按日期升序在前）
 - 一个条目可属 0~N 个专题

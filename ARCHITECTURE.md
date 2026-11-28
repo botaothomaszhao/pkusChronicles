@@ -55,6 +55,20 @@ Backlink {
 }
 ```
 
+### 搜索文档 (SearchDoc)
+构建时生成，不写入 `src/data/`，由 `/search/index.json` 输出：
+
+```
+SearchDoc {
+  type: 'entry' | 'topic' | 'resource'
+  slug: string
+  title: string
+  date?: string           // 原始展示日期，格式不定
+  year?: number           // 从 date 提取的四位年份，用于时间筛选
+  text: string            // 正文纯文本（去标签与样式，保留评论区）
+}
+```
+
 ## 页面路由
 
 | 路由 | 页面 | 说明 |
@@ -65,6 +79,8 @@ Backlink {
 | `/topic/[slug]` | 专题详情页 | 说明 + 下属条目有序列表 |
 | `/resource` | 资料保存汇总页 | 全部独立存档的资料列表 |
 | `/resource/[slug]` | 资料详情页 | 正文 + 原始出处 + 引用列表 |
+| `/search` | 站内搜索页 | 前端加载索引，按关键词、类型、年份与标题/全文筛选 |
+| `/search/index.json` | 搜索索引 | 构建时生成的全文索引，仅搜索页按需加载 |
 | `/links` | 友情链接页 | 正文来自 `src/content/pages/links.html`，同样经 processContentHtml 处理 |
 
 ## 条目详情页的导航上下文
@@ -184,9 +200,14 @@ pkuschronicles/
 │   │   ├── resource/
 │   │   │   ├── index.astro     # 资料保存汇总页
 │   │   │   └── [slug].astro    # 资料详情页
+│   │   ├── search.astro        # 站内搜索页
+│   │   ├── search/
+│   │   │   └── index.json.ts   # 构建时输出搜索索引
 │   │   └── links.astro         # 友情链接页
 │   ├── lib/
-│   │   └── backlinks.ts        # 构建时计算反向引用
+│   │   ├── backlinks.ts        # 构建时计算反向引用
+│   │   ├── search.ts           # 搜索匹配、高亮与年份提取（构建端/浏览器共用）
+│   │   └── search-index.ts     # 构建时生成搜索索引
 │   └── layouts/
 │       └── BaseLayout.astro
 ├── astro.config.mjs
@@ -213,6 +234,18 @@ pkuschronicles/
 **清理未引用资产**：运行 `node scripts/cleanup-assets.mjs`，扫描所有 content HTML（`entries`/`topics`/`pages`/`resources`）中引用的根路径资产，删除 `public/` 根下未被引用且属于托管扩展名的文件。`npm run r2-sync` 会先自动执行这一步，再同步到 R2。
 
 **部署**：`npm run deploy`（= build + r2 同步与替换 + wrangler deploy）。
+
+## 站内搜索
+
+纯静态实现，无后端：
+
+- 构建时 `src/lib/search-index.ts` 读取条目、专题、资料的正文 HTML 生成 `SearchDoc[]`，由 `src/pages/search/index.json.ts` 输出 `/search/index.json`；只有 `/search` 页面进入时 fetch 一次（约 1.56MB，gzip 约 600KB），其他页面零开销
+- `htmlToText` 剔除 `<style>`/`<script>`、HTML 标签与实体，并压缩空白；这是索引体积的主要控制手段，银杏时报评论区保留在索引中
+- 中文不做分词，客户端直接按子串匹配，空格分隔的多个词为 AND 关系；`normalize` 统一做 NFKC 与小写，只在匹配时使用，摘要仍显示原文
+- 筛选：类型多选（条目/专题/资料）、年份区间（`year` 由 `date` 提取，年粒度；专题没有日期，设置年份后不参与）、范围（全文/仅标题，默认全文）
+- 排序：默认按相关性（标题命中权重最高、正文命中次数封顶），可切换时间顺序（年份升序，同一年内仍按相关性，无日期的专题置后）；结果以整块可点击的卡片展示，附命中位置摘要与 `<mark>` 高亮，仅标题模式不显示摘要
+- 搜索状态写入 URL（`q`、`type`、`from`、`to`、`scope`、`sort`），刷新或分享可还原
+- 索引放在 `/search/index.json` 子目录：`scripts/r2-deploy.mjs` 会删除 `dist/` 根级附件（`.json` 在托管扩展名内），子目录不受影响
 
 ## 关于切换导航的实现思路
 

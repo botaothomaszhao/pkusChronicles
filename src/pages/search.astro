@@ -1,0 +1,362 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import entries from '../data/entries.json';
+import resources from '../data/resources.json';
+import { extractYear } from '../lib/search';
+
+const years = [
+  ...new Set(
+    [...entries, ...resources]
+      .map((item) => extractYear(item.date))
+      .filter((year): year is number => year != null)
+  ),
+].sort((a, b) => a - b);
+---
+
+<BaseLayout title="搜索">
+  <h1>搜索</h1>
+  <div class="search-bar">
+    <input
+      id="search-input"
+      type="search"
+      placeholder="输入关键词，搜索条目、专题、资料的标题与正文"
+      autocomplete="off"
+      autofocus
+    />
+  </div>
+  <div class="filters">
+    <div class="filter-group" role="group" aria-label="类型">
+      <button type="button" data-type-all>全部</button>
+      <button type="button" data-type="entry">条目</button>
+      <button type="button" data-type="topic">专题</button>
+      <button type="button" data-type="resource">资料</button>
+    </div>
+    <label class="range-label">
+      时间
+      <select id="year-from">
+        <option value="">不限</option>
+        {years.map((year) => <option value={year}>{year}</option>)}
+      </select>
+      至
+      <select id="year-to">
+        <option value="">不限</option>
+        {years.map((year) => <option value={year}>{year}</option>)}
+      </select>
+    </label>
+    <div class="filter-group" role="group" aria-label="搜索范围">
+      <button type="button" data-scope="all">全文</button>
+      <button type="button" data-scope="title">仅标题</button>
+    </div>
+    <div class="filter-group" role="group" aria-label="排序">
+      <button type="button" data-sort="relevance">相关性</button>
+      <button type="button" data-sort="time">时间顺序</button>
+    </div>
+    <span class="filter-meta">共 <span id="result-count">0</span> 条</span>
+  </div>
+  <p id="search-status" class="search-status">正在加载索引…</p>
+  <ol id="results" class="results"></ol>
+</BaseLayout>
+
+<script>
+  import {
+    prepareDocs,
+    search,
+    type PreparedDoc,
+    type SearchDoc,
+    type SearchDocType,
+  } from '../lib/search';
+
+  const input = document.getElementById('search-input') as HTMLInputElement;
+  const typeButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-type]'));
+  const typeResetButton = document.querySelector('[data-type-all]') as HTMLButtonElement;
+  const scopeButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-scope]'));
+  const sortButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-sort]'));
+  const fromSelect = document.getElementById('year-from') as HTMLSelectElement;
+  const toSelect = document.getElementById('year-to') as HTMLSelectElement;
+  const countElement = document.getElementById('result-count') as HTMLElement;
+  const statusElement = document.getElementById('search-status') as HTMLElement;
+  const resultsElement = document.getElementById('results') as HTMLElement;
+
+  const TYPE_LABELS: Record<SearchDocType, string> = {
+    entry: '条目',
+    topic: '专题',
+    resource: '资料',
+  };
+
+  let docs: PreparedDoc[] | null = null;
+  const activeTypes = new Set<SearchDocType>();
+  let titleOnly = false;
+  let sortOrder: 'relevance' | 'time' = 'relevance';
+
+  const syncControls = () => {
+    typeResetButton.classList.toggle('active', activeTypes.size === 0);
+    for (const button of typeButtons) {
+      button.classList.toggle('active', activeTypes.has(button.dataset.type as SearchDocType));
+    }
+    for (const button of scopeButtons) {
+      button.classList.toggle('active', (button.dataset.scope === 'title') === titleOnly);
+    }
+    for (const button of sortButtons) {
+      button.classList.toggle('active', button.dataset.sort === sortOrder);
+    }
+  };
+
+  const readState = () => {
+    const params = new URLSearchParams(location.search);
+    input.value = params.get('q') ?? '';
+    activeTypes.clear();
+    for (const type of (params.get('type') ?? '').split(',')) {
+      if (type === 'entry' || type === 'topic' || type === 'resource') activeTypes.add(type);
+    }
+    titleOnly = params.get('scope') === 'title';
+    sortOrder = params.get('sort') === 'time' ? 'time' : 'relevance';
+    fromSelect.value = params.get('from') ?? '';
+    toSelect.value = params.get('to') ?? '';
+    syncControls();
+  };
+
+  const writeState = () => {
+    const params = new URLSearchParams();
+    if (input.value.trim()) params.set('q', input.value.trim());
+    if (activeTypes.size > 0) params.set('type', [...activeTypes].join(','));
+    if (fromSelect.value) params.set('from', fromSelect.value);
+    if (toSelect.value) params.set('to', toSelect.value);
+    if (titleOnly) params.set('scope', 'title');
+    if (sortOrder === 'time') params.set('sort', 'time');
+    const query = params.toString();
+    history.replaceState(null, '', query ? `?${query}` : location.pathname);
+  };
+
+  const render = () => {
+    if (!docs) return;
+
+    const from = fromSelect.value ? Number(fromSelect.value) : undefined;
+    const to = toSelect.value ? Number(toSelect.value) : undefined;
+    const results = search(docs, {
+      q: input.value,
+      types: [...activeTypes],
+      from,
+      to,
+      titleOnly,
+      sort: sortOrder,
+    });
+
+    if (!input.value.trim() && activeTypes.size === 0 && from == null && to == null) {
+      countElement.textContent = '0';
+      resultsElement.innerHTML = '';
+      statusElement.textContent = '输入关键词开始搜索，或选择类型、时间浏览。';
+      return;
+    }
+
+    countElement.textContent = String(results.length);
+
+    if (results.length === 0) {
+      resultsElement.innerHTML = '';
+      statusElement.textContent = '没有匹配的结果。';
+      return;
+    }
+
+    statusElement.textContent = '';
+    resultsElement.innerHTML = results
+      .map(
+        ({ doc, titleHtml, snippetHtml }) => `
+          <li class="result">
+            <a class="result-link" href="/${doc.type}/${doc.slug}">
+              <span class="result-title">${titleHtml}</span>
+              <span class="result-meta">
+                <span class="type-badge">${TYPE_LABELS[doc.type]}</span>
+                ${doc.date ? `<time>${doc.date}</time>` : ''}
+              </span>
+              ${snippetHtml ? `<span class="snippet">${snippetHtml}</span>` : ''}
+            </a>
+          </li>`
+      )
+      .join('');
+  };
+
+  input.addEventListener('input', () => {
+    writeState();
+    render();
+  });
+
+  typeResetButton.addEventListener('click', () => {
+    activeTypes.clear();
+    syncControls();
+    writeState();
+    render();
+  });
+
+  for (const button of typeButtons) {
+    button.addEventListener('click', () => {
+      const type = button.dataset.type as SearchDocType;
+      if (activeTypes.has(type)) activeTypes.delete(type);
+      else activeTypes.add(type);
+      syncControls();
+      writeState();
+      render();
+    });
+  }
+
+  for (const button of scopeButtons) {
+    button.addEventListener('click', () => {
+      titleOnly = button.dataset.scope === 'title';
+      syncControls();
+      writeState();
+      render();
+    });
+  }
+
+  for (const button of sortButtons) {
+    button.addEventListener('click', () => {
+      sortOrder = button.dataset.sort === 'time' ? 'time' : 'relevance';
+      syncControls();
+      writeState();
+      render();
+    });
+  }
+
+  fromSelect.addEventListener('change', () => {
+    writeState();
+    render();
+  });
+  toSelect.addEventListener('change', () => {
+    writeState();
+    render();
+  });
+
+  readState();
+
+  fetch('/search/index.json')
+    .then((response) => response.json())
+    .then((data: SearchDoc[]) => {
+      docs = prepareDocs(data);
+      render();
+    })
+    .catch(() => {
+      statusElement.textContent = '索引加载失败，请刷新重试。';
+    });
+</script>
+
+<style>
+  .search-bar {
+    margin: 1.2em 0 0.6em;
+  }
+
+  #search-input {
+    font: inherit;
+    width: 100%;
+    max-width: 34em;
+    padding: 4px 8px;
+    border: 1px solid #d8dad9;
+    border-radius: 3px;
+  }
+
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6em 1.2em;
+    margin: 1.2em 0;
+  }
+
+  .filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .filter-group button {
+    font: inherit;
+    font-size: 14px;
+    color: #585a5a;
+    background: transparent;
+    border: 1px solid #d8dad9;
+    border-radius: 3px;
+    padding: 2px 8px;
+    cursor: pointer;
+  }
+
+  .filter-group button.active {
+    color: #262626;
+    background: #eef1f0;
+    border-color: #b9c0bd;
+  }
+
+  .range-label,
+  .filter-meta {
+    color: #8c8c8c;
+    font-size: 14px;
+  }
+
+  .range-label select {
+    font: inherit;
+    font-size: 13px;
+    padding: 1px 2px;
+  }
+
+  .search-status {
+    color: #8c8c8c;
+  }
+</style>
+
+<style is:global>
+  .results {
+    list-style: none;
+    padding: 0;
+    margin: 1.5em 0;
+  }
+
+  .results .result {
+    margin: 0.8em 0;
+  }
+
+  .results .result-link {
+    display: block;
+    padding: 0.6em 0.8em;
+    border: 1px solid #e2e5e3;
+    border-radius: 4px;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .results .result-link:hover {
+    background: #f7f8f7;
+    border-color: #cfd4d1;
+  }
+
+  .results .result-title {
+    display: block;
+    font-size: 1.05em;
+  }
+
+  .results .result-link:hover .result-title {
+    text-decoration: underline;
+  }
+
+  .results .result-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.6em;
+    margin-top: 0.25em;
+    color: #8c8c8c;
+    font-size: 13px;
+  }
+
+  .results .type-badge {
+    border: 1px solid #d8dad9;
+    border-radius: 3px;
+    padding: 0 4px;
+  }
+
+  .results .snippet {
+    display: block;
+    margin-top: 0.4em;
+    color: #585a5a;
+  }
+
+  .results mark {
+    background: #fff0a8;
+    color: inherit;
+    padding: 0;
+  }
+</style>

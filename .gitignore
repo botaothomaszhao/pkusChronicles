@@ -12,6 +12,9 @@ dist/
 # Astro 缓存
 .astro/
 
+# Wrangler 本地状态
+.wrangler/
+
 # 本地图片和文件（导入时下载，后续上传 R2，不上传 git）
 public/
 

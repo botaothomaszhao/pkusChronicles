@@ -31,11 +31,12 @@ const resourceMeta: Array<{ slug: string; sourceUrl: string; title: string }> = 
     <title>{title} — 北大附中校史</title>
   </head>
   <body>
-    <nav>
+    <nav class="site-nav">
       <a href="/">时间线</a>
       <a href="/topic">专题</a>
       <a href="/resource">资料保存</a>
       <a href="/links">友情链接</a>
+      <a href="/search" class="search-link">搜索</a>
     </nav>
     <main>
       <slot />
@@ -75,3 +76,16 @@ const resourceMeta: Array<{ slug: string; sourceUrl: string; title: string }> = 
     </script>
   </body>
 </html>
+
+<style>
+  .site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75em;
+  }
+
+  .site-nav .search-link {
+    margin-left: auto;
+  }
+</style>
