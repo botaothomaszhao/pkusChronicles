@@ -40,7 +40,8 @@ export function buildBacklinks(
     const html = readFileSync(source.file, 'utf-8');
     let match: RegExpExecArray | null;
     while ((match = linkRegex.exec(html)) !== null) {
-      const target = `${match[1]}:${match[2]}`;
+      const slug = match[2].split(/[?#]/)[0].replace(/\/+$/, '');
+      const target = `${match[1]}:${slug}`;
       const list = index.get(target);
       if (!list) {
         index.set(target, [{ type: source.type, slug: source.slug, title: source.title }]);

@@ -303,9 +303,13 @@ async function main() {
 
   // === 写入 entries.json ===
 
+  // 提取日期中的数字段，兼容 `2020?`、`2014秋` 等未确认格式
+  function dateParts(date) {
+    return (date.match(/\d+/g) ?? []).map(Number);
+  }
   function compareDate(a, b) {
-    const pa = a.date.split('.').map(Number);
-    const pb = b.date.split('.').map(Number);
+    const pa = dateParts(a.date);
+    const pb = dateParts(b.date);
     const len = Math.max(pa.length, pb.length);
     for (let i = 0; i < len; i++) {
       const va = pa[i] ?? 0;

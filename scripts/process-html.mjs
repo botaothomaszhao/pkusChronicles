@@ -63,12 +63,29 @@ function getSourceUrlMap() {
     return sourceUrlMap;
 }
 
+let pathTitleMap = null;
+
+/**
+ * 构建站内路径 -> 标题映射，用于把以地址为文本的站内链接替换为页面标题。
+ */
+function getPathTitleMap() {
+    if (pathTitleMap) return pathTitleMap;
+    pathTitleMap = new Map();
+    const read = (name) => JSON.parse(readFileSync(join(process.cwd(), 'src/data', name), 'utf-8'));
+    for (const e of read('entries.json')) pathTitleMap.set(`/entry/${e.slug}`, e.title);
+    for (const t of read('topics.json')) pathTitleMap.set(`/topic/${t.slug}`, t.title);
+    for (const r of read('resources.json')) pathTitleMap.set(`/resource/${r.slug}`, r.title);
+    return pathTitleMap;
+}
+
 /**
  * 处理条目/专题的 HTML body：
  * 1. 下载 <img> 中的远程图片到 public/<filename>，并替换 src 为 /<filename>
  * 2. 将带有 title 的 <img> 转换为 <figure>/<figcaption> 题注
  * 3. 将 Markdown 脚注 [^x]: / [^x] 转换为 <ol class="footnotes-list"> 列表及行内角标
  * 4. 将语雀链接 (`pkuschool.yuque.com/cl0o8b/…`) 转换为站内链接
+ * 5. 将站内绝对链接 (`https://pkuschronicles.com/…`) 转换为站内路径
+ * 6. 将站内链接中以地址为文本的改为目标页面标题
  *
  * @param {string} body - 原始 HTML
  * @returns {Promise<string>} - 处理后的 HTML
@@ -134,10 +151,10 @@ export async function processContentHtml(body) {
     // 3. 将 Markdown 脚注 [^x] / [^x]: 转换为 HTML 角标
     // 将连续定义段落合并为 <ol class="footnotes-list">
     result = result.replace(
-        /(<p[^>]*><span[^>]*class="ne-text"[^>]*>\[\^(\d+)]: [\s\S]*?<\/p>\s*)+/gi,
+        /(<p[^>]*><span[^>]*class="ne-text"[^>]*>\[\^(\d+)]:\s*[\s\S]*?<\/p>\s*)+/gi,
         (match) => {
             const items = match.replace(
-                /<p[^>]*><span[^>]*class="ne-text"[^>]*>\[\^(\d+)]: ([\s\S]*?)<\/span>([\s\S]*?)<\/p>/gi,
+                /<p[^>]*><span[^>]*class="ne-text"[^>]*>\[\^(\d+)]:\s*([\s\S]*?)<\/span>([\s\S]*?)<\/p>/gi,
                 (m, num, spanContent, rest) =>
                     `<li id="fn-${num}"><a href="#fnref-${num}" class="fn-back">↩</a> ${spanContent}${rest.trim()}</li>`
             );
@@ -168,10 +185,32 @@ export async function processContentHtml(body) {
         }
     );
 
-    // 5. 将微信公众文章链接提取为独立资源页并转换链接
+    // 5. 将站内绝对链接转换为站内路径
+    result = result.replace(
+        /href="https:\/\/pkuschronicles\.com(\/[^"]*)?"/gi,
+        (match, path = '') => `href="${path || '/'}"`
+    );
+
+    // 6. 将站内链接中以地址为文本的改为目标页面标题
+    const titleMap = getPathTitleMap();
+    result = result.replace(
+        /<a\b([^>]*)>([\s\S]*?)<\/a>/gi,
+        (match, attrs, inner) => {
+            const hrefMatch = attrs.match(/\shref="([^"]*)"/i);
+            if (!hrefMatch) return match;
+            const path = hrefMatch[1].split(/[?#]/)[0].replace(/\/+$/, '');
+            const title = titleMap.get(path);
+            if (!title) return match;
+            const text = inner.replace(/<[^>]*>/g, '').trim();
+            if (!/^(?:https?:\/\/)?(?:www\.)?pkuschronicles\.com(?:\/\S*)?$/i.test(text)) return match;
+            return match.replace(inner, () => inner.replace(text, () => title));
+        }
+    );
+
+    // 7. 将微信公众文章链接提取为独立资源页并转换链接
     result = await processWechatLinks(result);
 
-    // 6. 将指向资源 sourceUrl 的外链转换为站内资源链接
+    // 8. 将指向资源 sourceUrl 的外链转换为站内资源链接
     // `(?<!-)href` 避免误匹配语雀导出的 data-href 属性；站内链接（以 / 开头）跳过
     const sourceMap = getSourceUrlMap();
     if (sourceMap.size > 0) {

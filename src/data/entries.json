@@ -105,6 +105,13 @@
     "contentFile": "2010-shou-jie-gai-ge-she-li-dan-yuan-zhi-dao-shi-zhi-deng-shi-gong-ing.html"
   },
   {
+    "yqid": "tt5pyzadv8mgz3iu",
+    "slug": "2012-cheng-li-di-qi-dan-yuan",
+    "title": "成立第七单元",
+    "date": "2012",
+    "contentFile": "2012-cheng-li-di-qi-dan-yuan.html"
+  },
+  {
     "yqid": "lch83xwx3qyfbzeu",
     "slug": "2012-she-li-xue-yuan-zhi",
     "title": "设立学院制",
@@ -115,7 +122,7 @@
     "yqid": "th09yg4es038g7xg",
     "slug": "2013-dan-yuan-gai-wei-shu-yuan",
     "title": "单元改为书院",
-    "date": "2013",
+    "date": "2013.7",
     "contentFile": "2013-dan-yuan-gai-wei-shu-yuan.html"
   },
   {
@@ -124,6 +131,13 @@
     "title": "旧体育馆拆除",
     "date": "2013.11",
     "contentFile": "2013-jiu-ti-yu-guan-chai-chu.html"
+  },
+  {
+    "yqid": "xlhm8wgmg60uf5yt",
+    "slug": "2014-shu-yuan-geng-ming-bing-tuo-li-xue-yuan",
+    "title": "书院更名并脱离学院",
+    "date": "2014秋",
+    "contentFile": "2014-shu-yuan-geng-ming-bing-tuo-li-xue-yuan.html"
   },
   {
     "slug": "2014-ti-yu-guan-yi-qi-kai-gong",
@@ -210,6 +224,13 @@
     "contentFile": "2019-yu-wen-ke-kai-shi-shi-yong-yammer-jiao-xue-ju-ti-shi-jian-dai-kao.html"
   },
   {
+    "yqid": "ge3rpi87s9s1dqe9",
+    "slug": "2020-xi-lou-xi-ce-da-ting-wen-hua-qiang-hai-bao-geng-huan-dai-wan-shan",
+    "title": "西楼西侧大厅文化墙海报更换（待完善）",
+    "date": "2020?",
+    "contentFile": "2020-xi-lou-xi-ce-da-ting-wen-hua-qiang-hai-bao-geng-huan-dai-wan-shan.html"
+  },
+  {
     "yqid": "mtiaxi3pvgf35oim",
     "slug": "2020-cheng-li-hong-yi-shu-yuan",
     "title": "成立弘毅书院",
@@ -287,20 +308,6 @@
     "contentFile": "2023-dian-zi-she-bei-zheng-ce-fa-ping-ban-dai-wan-shan.html"
   },
   {
-    "slug": "2023-hua-yuan-ji-yu-guo-chi-luo-cheng",
-    "title": "花园及“雨果池”落成",
-    "date": "2023.9",
-    "contentFile": "2023-hua-yuan-ji-yu-guo-chi-luo-cheng.html",
-    "yqid": "ctkhsecls936q6g7"
-  },
-  {
-    "slug": "2023-da-bai-yang-chai-chu",
-    "title": "大白杨拆除",
-    "date": "2023.11",
-    "contentFile": "2023-da-bai-yang-chai-chu.html",
-    "yqid": "rgr4ncapdu1t8l7r"
-  },
-  {
     "slug": "2023-nu-shen-xiang-ban-qian-ji-xi-lou-wai-xuan-chuan-dai-shi-gong",
     "title": "女神像搬迁及西楼外宣传（待施工）",
     "date": "2023.8?",
@@ -322,11 +329,25 @@
     "contentFile": "2023-xin-xi-hua-ru-jiao-zhi-xiang-qi-ta-tiao-mu-lian-jie-dai-bu.html"
   },
   {
+    "slug": "2023-hua-yuan-ji-yu-guo-chi-luo-cheng",
+    "title": "花园及“雨果池”落成",
+    "date": "2023.9",
+    "contentFile": "2023-hua-yuan-ji-yu-guo-chi-luo-cheng.html",
+    "yqid": "ctkhsecls936q6g7"
+  },
+  {
     "yqid": "xglgbgumrkzdhgg9",
     "slug": "2023-xue-xiao-guan-fang-bu-men-yu-jiao-xue-tui-chu-yammer",
     "title": "学校官方部门与教学退出 Yammer",
     "date": "2023.9",
     "contentFile": "2023-xue-xiao-guan-fang-bu-men-yu-jiao-xue-tui-chu-yammer.html"
+  },
+  {
+    "slug": "2023-da-bai-yang-chai-chu",
+    "title": "大白杨拆除",
+    "date": "2023.11",
+    "contentFile": "2023-da-bai-yang-chai-chu.html",
+    "yqid": "rgr4ncapdu1t8l7r"
   },
   {
     "slug": "2024-shuang-luo-xuan-diao-su-luo-cheng",
@@ -376,26 +397,5 @@
     "title": "东墙拆除（老照片待补）",
     "date": "2026.8.16",
     "contentFile": "2026-dong-qiang-chai-chu-lao-zhao-pian-dai-bu.html"
-  },
-  {
-    "yqid": "ge3rpi87s9s1dqe9",
-    "slug": "2020-xi-lou-xi-ce-da-ting-wen-hua-qiang-hai-bao-geng-huan-dai-wan-shan",
-    "title": "西楼西侧大厅文化墙海报更换（待完善）",
-    "date": "2020?",
-    "contentFile": "2020-xi-lou-xi-ce-da-ting-wen-hua-qiang-hai-bao-geng-huan-dai-wan-shan.html"
-  },
-  {
-    "yqid": "tt5pyzadv8mgz3iu",
-    "slug": "2012-cheng-li-di-qi-dan-yuan",
-    "title": "成立第七单元",
-    "date": "2012",
-    "contentFile": "2012-cheng-li-di-qi-dan-yuan.html"
-  },
-  {
-    "yqid": "xlhm8wgmg60uf5yt",
-    "slug": "2014-shu-yuan-geng-ming-bing-tuo-li-xue-yuan",
-    "title": "书院更名并脱离学院",
-    "date": "2014",
-    "contentFile": "2014-shu-yuan-geng-ming-bing-tuo-li-xue-yuan.html"
   }
 ]
