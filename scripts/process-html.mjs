@@ -2,8 +2,10 @@ import {writeFileSync, existsSync, mkdirSync, readFileSync, statSync, readdirSyn
 import {join, extname, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {processWechatLinks} from './wechat-resource.mjs';
+import {createAssetStore} from './assets.mjs';
 
 const PUBLIC_DIR = join(process.cwd(), 'public');
+const assetStore = createAssetStore(PUBLIC_DIR);
 
 function requireEnv(name) {
     const value = process.env[name];
@@ -121,7 +123,7 @@ export async function processContentHtml(body) {
                     const res = await fetch(src);
                     if (!res.ok) throw new Error(`HTTP ${res.status}`);
                     const buffer = Buffer.from(await res.arrayBuffer());
-                    writeFileSync(localPath, buffer);
+                    filename = assetStore.write(filename, buffer);
                 } catch (err) {
                     console.error(`[图片下载失败] ${src}: ${err.message}`);
                     continue;

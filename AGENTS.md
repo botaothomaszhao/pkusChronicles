@@ -37,7 +37,7 @@ npm run deploy                                    # build + r2-deploy + wrangler
 - `src/lib/search-index.ts` — 构建时从条目、专题、资料正文 HTML 生成搜索索引（剔除样式与脚本）
 - `src/pages/search.astro` / `src/pages/search/index.json.ts` — 站内搜索页与索引输出（索引仅搜索页按需加载）
 - `scripts/yuque-import.mjs` — 从语雀导出目录导入条目，自动下载图片到 `public/` 根并替换 HTML 中的 src；`resource` 前缀导入为资料条目
-- `scripts/process-html.mjs` — HTML 处理管线（图片下载到 `public/` 根、微信文章链接转资源页、脚注等其他转换），被 `yuque-import.mjs` 调用，也可独立运行
+- `scripts/process-html.mjs` — HTML 处理管线（图片下载到 `public/` 根、微信文章链接转资源页、脚注等其他转换），被 `yuque-import.mjs` 调用，也可独立运行；下载的图片与 `public/` 中已有文件内容完全相同时复用已有文件名
 - `scripts/wechat-resource.mjs` — 微信公众文章链接处理（调用 wx.bdfz.net API 转存为资源页），被 `process-html.mjs` 调用；转存时下载的图片以 src 的确定性 hash 命名并自带白名单后缀（pathname 扩展名 > `wx_fmt` > magic bytes），避免不同图尾段同名（如 `/640`）或产生无后缀文件
 - `scripts/redownload-wechat.mjs` — 重新转存 `resources.json` 中所有指向 `mp.weixin.qq.com/s/` 的已有资源，刷新其正文、图片与日期；可传 slug 只处理单条
 - `scripts/cleanup-assets.mjs` — 清理 `public/` 根下未被任何 HTML 引用的附件资产（图片/视频/PDF 等）

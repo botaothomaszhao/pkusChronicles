@@ -3,9 +3,11 @@ import { join, extname } from 'node:path';
 import { createHash } from 'node:crypto';
 import { pinyin } from 'pinyin';
 import { parse as parseCss, generate as generateCss } from 'css-tree';
+import { createAssetStore } from './assets.mjs';
 
 const WX_BASE_URL = 'https://wx.bdfz.net';
 const PUBLIC_DIR = join(process.cwd(), 'public');
+const assetStore = createAssetStore(PUBLIC_DIR);
 const RESOURCES_DIR = join(process.cwd(), 'src/content/resources');
 const RESOURCES_FILE = join(process.cwd(), 'src/data/resources.json');
 const FETCH_TIMEOUT_MS = 30000;
@@ -196,9 +198,8 @@ export async function downloadRemoteImages(html) {
             continue;
           }
           filename = `${name}.${detected}`;
-          localPath = join(PUBLIC_DIR, filename);
         }
-        writeFileSync(localPath, buffer);
+        filename = assetStore.write(filename, buffer);
       } catch (err) {
         console.error(`[微信图片下载失败] ${src}: ${err.message}`);
         continue;
