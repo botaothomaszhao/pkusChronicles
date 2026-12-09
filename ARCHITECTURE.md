@@ -34,7 +34,7 @@ Topic {
 Resource {
   slug: string            // URL 标识
   title: string           // 标题
-  type: 'yxtimes' | 'article' | 'webpage' | 'video' | 'file'   // 资料形式
+  type: 'yxtimes' | 'article' | 'wechat' | 'webpage' | 'video' | 'file'   // 资料形式
   date?: string           // 可选时间，如 "2023.8.10"
   sourceUrl?: string      // 可选原始出处链接（公众号/B站/网盘等）
   contentFile?: string    // 可选正文 HTML；file 类型时为 PDF 等文件的根路径
@@ -219,7 +219,7 @@ pkuschronicles/
 附件资产（图片、视频、PDF 及其他文件）统一扁平存放在 `public/` 根目录，文件名保持 UUID 或 ASCII 名（如 `1783671726076-xxxx.png`、`some-doc.pdf`）。源码 HTML 以根路径引用：`/<filename>`；R2 直链则为 `https://r2.pkuschronicles.com/<filename>`。
 
 - **`scripts/process-html.mjs`** 在导入时自动将 `<img src="...">` 的远程图片下载到 `public/<uuid>.ext`，并把正文 `src` 替换为 `/<uuid>.ext`（UUID 来自 URL 最后一段）
-- **`scripts/wechat-resource.mjs`** 被 `processContentHtml` 调用：扫描正文中指向 `https://mp.weixin.qq.com/s/...` 的链接，经由 `https://wx.bdfz.net`（API）抓取文章、下载其图片、生成资源页（`type: article`，`sourceUrl` 为原始链接）写入 `resources.json`，并把链接替换为 `/resource/<slug>`；若锚点文本本身就是链接则一并替换为文章标题。以 `sourceUrl` 判重，未入库资源自动新生成。抓取时移除页面外壳（`source`/`footer`/`h1`/`meta`，仅保留 `<article>` 内容），保留 `<head>` 中的 `<style>` 块并用 `css-tree` 把其中的全局选择器收敛到 `.entry-content`（`@font-face`/`@keyframes` 不动、`:root` 变量改落到 `.entry-content` 上），确保样式只作用于内容、不污染站点导航/标题/结尾，并从渲染页 `.meta` 的 `Published: YYYY-MM-DD` 提取日期写入 `Resource.date`（点分格式，如 `2022.3.14`），资源列表按日期升序与无日期组排序
+- **`scripts/wechat-resource.mjs`** 被 `processContentHtml` 调用：扫描正文中指向 `https://mp.weixin.qq.com/s/...` 的链接，经由 `https://wx.bdfz.net`（API）抓取文章、下载其图片、生成资源页（`type: wechat`，`sourceUrl` 为原始链接）写入 `resources.json`，并把链接替换为 `/resource/<slug>`；若锚点文本本身就是链接则一并替换为文章标题。以 `sourceUrl` 判重，未入库资源自动新生成。抓取时移除页面外壳（`source`/`footer`/`h1`/`meta`，仅保留 `<article>` 内容），保留 `<head>` 中的 `<style>` 块并用 `css-tree` 把其中的全局选择器收敛到 `.entry-content`（`@font-face`/`@keyframes` 不动、`:root` 变量改落到 `.entry-content` 上），确保样式只作用于内容、不污染站点导航/标题/结尾，并从渲染页 `.meta` 的 `Published: YYYY-MM-DD` 提取日期写入 `Resource.date`（点分格式，如 `2022.3.14`），资源列表按日期升序与无日期组排序
 - **`scripts/yuque-import.mjs`** 处理资料（`resource` 前缀）时，正文与条目走同一管线，附件同样落在 `public/` 根
 - 两条下载管线共用 `scripts/assets.mjs` 的 `createAssetStore`：写入图片前按内容 sha1 比对 `public/` 根下已有文件，内容完全相同时复用已有文件名，正文引用随之指向该文件，避免同一张图重复落盘
 - **`scripts/redownload-wechat.mjs`** 重新转存已入库的公众号资源：读取 `resources.json` 中 `sourceUrl` 匹配 `mp.weixin.qq.com/s/` 的条目，逐条调用 `importWechatUrl` 覆盖更新正文、图片与日期。用法 `node scripts/redownload-wechat.mjs [<slug>]`，不带参数处理全部，带 slug 只处理该条；单条失败不影响其余条目，最后输出成功/失败计数

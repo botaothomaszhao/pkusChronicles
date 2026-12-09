@@ -378,7 +378,7 @@ export async function importWechatUrl(wechatUrl) {
   const resource = {
     slug: finalSlug,
     ...(title ? { title } : existing ? { title: existing.title } : {}),
-    type: 'article',
+    type: 'wechat',
     sourceUrl: wechatUrl,
     contentFile: `${finalSlug}.html`,
     ...(publishedDate ? { date: publishedDate } : {}),

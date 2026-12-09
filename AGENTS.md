@@ -62,7 +62,7 @@ npm run deploy                                    # build + r2-deploy + wrangler
 见 `ARCHITECTURE.md` 的完整定义。核心要点：
 - `Entry`: slug, title, date, contentFile, yqid
 - `Topic`: slug, title, descriptionFile, entries[]
-- `Resource`: slug, title, type('yxtimes'|'article'|'webpage'|'video'|'file'), date?, sourceUrl?, contentFile?, description?, yqid?
+- `Resource`: slug, title, type('yxtimes'|'article'|'wechat'|'webpage'|'video'|'file'), date?, sourceUrl?, contentFile?, description?, yqid?
 - `SearchDoc`: type, slug, title, date?, year?, text — 构建时从三类内容生成的搜索索引，不落盘
 - 时间线顺序 = entries.json 数组顺序（不依赖 date 字段）
 - 资料保存页顺序 = resources.json 数组顺序（有 date 按日期升序在前）
