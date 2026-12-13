@@ -247,11 +247,11 @@ async function main() {
       continue;
     }
 
-    // 常规条目：需满足 `<日期> - <标题>` 结构，否则忽略
+    // 常规条目：前缀必须是日期，其余前缀一律忽略
     const date = prefix;
     const displayTitle = rest;
-    if (!hasSep || !date.match(/\d{4}/)) {
-      console.log(`[忽略] ${yuqueSlug}: ${titleRaw} 无日期或日期格式非法`);
+    if (!hasSep || !/^\d{4}/.test(date)) {
+      console.log(`[忽略] ${yuqueSlug}: ${titleRaw} 前缀不是日期`);
       continue;
     }
 
