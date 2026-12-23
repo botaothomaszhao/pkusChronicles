@@ -119,6 +119,13 @@
     "contentFile": "2012-she-li-xue-yuan-zhi.html"
   },
   {
+    "yqid": "qxmge15lulk4icxd",
+    "slug": "2013-sheng-qi-huan-gao-shi-jian",
+    "title": "升旗换稿事件",
+    "date": "2013.1.14",
+    "contentFile": "2013-sheng-qi-huan-gao-shi-jian.html"
+  },
+  {
     "yqid": "th09yg4es038g7xg",
     "slug": "2013-dan-yuan-gai-wei-shu-yuan",
     "title": "单元改为书院",
@@ -245,6 +252,13 @@
     "contentFile": "2020-cheng-li-hong-yi-shu-yuan.html"
   },
   {
+    "yqid": "bgatq63vczlp0k2q",
+    "slug": "2020-ke-biao",
+    "title": "课表",
+    "date": "2020.9",
+    "contentFile": "2020-ke-biao.html"
+  },
+  {
     "yqid": "pgimgpg68v71vrme",
     "slug": "2020-xue-sheng-tong-guo-yammer-fan-ying-shi-tang-wen-ti-tui-dong-geng-huan-cheng-bao-shang",
     "title": "学生通过 Yammer 反映食堂问题，推动更换承包商",
@@ -280,6 +294,13 @@
     "yqid": "hrtbpez3rno4hlmz"
   },
   {
+    "yqid": "bwgf89q582zrb9nh",
+    "slug": "2022-chun-ji-xue-qi-ke-biao",
+    "title": "春季学期课表",
+    "date": "2022.3",
+    "contentFile": "2022-chun-ji-xue-qi-ke-biao.html"
+  },
+  {
     "slug": "2022-ma-yu-guo-ren-xiao-chang",
     "title": "马玉国任校长",
     "date": "2022.3.15",
@@ -306,6 +327,13 @@
     "title": "书院归入学院管理（信息待补）",
     "date": "2022.9",
     "contentFile": "2022-shu-yuan-gui-ru-xue-yuan-guan-li-xin-xi-dai-bu.html"
+  },
+  {
+    "yqid": "zcvcpgw27wwyydc3",
+    "slug": "2022-ke-biao",
+    "title": "课表",
+    "date": "2022.9",
+    "contentFile": "2022-ke-biao.html"
   },
   {
     "yqid": "dcxcim6yduq2v5g3",
@@ -350,6 +378,13 @@
     "contentFile": "2023-xue-xiao-guan-fang-bu-men-yu-jiao-xue-tui-chu-yammer.html"
   },
   {
+    "yqid": "dbcc0zpmb8lwhtqk",
+    "slug": "2023-ke-biao",
+    "title": "课表",
+    "date": "2023.9",
+    "contentFile": "2023-ke-biao.html"
+  },
+  {
     "slug": "2023-da-bai-yang-chai-chu",
     "title": "大白杨拆除",
     "date": "2023.11",
@@ -369,6 +404,20 @@
     "title": "暑假装修，更换桌椅",
     "date": "2024.8",
     "contentFile": "2024-shu-jia-zhuang-xiu-geng-huan-zhuo-yi.html"
+  },
+  {
+    "yqid": "hp6rattcyucxgt0f",
+    "slug": "2024-ke-biao-cuo-feng-chi-fan-xiang-guan-xin-xi-dai-bu",
+    "title": "课表（错峰吃饭相关信息待补）",
+    "date": "2024.9",
+    "contentFile": "2024-ke-biao-cuo-feng-chi-fan-xiang-guan-xin-xi-dai-bu.html"
+  },
+  {
+    "yqid": "vvsfnw1omhwrx4z2",
+    "slug": "2024-ge-wu-bao-min-guan-tui-dong-xia-wu-ke-jian-shi-chang-tiao-zheng",
+    "title": "格物保民官推动下午课间时长调整",
+    "date": "2024.12.9",
+    "contentFile": "2024-ge-wu-bao-min-guan-tui-dong-xia-wu-ke-jian-shi-chang-tiao-zheng.html"
   },
   {
     "yqid": "swdd2wedt4qg3edb",
@@ -392,6 +441,13 @@
     "contentFile": "2025-xue-ban-tui-guang-zhi-zheng-ge-gao-zhong-bu.html"
   },
   {
+    "yqid": "kqms6z6n1xpkga0u",
+    "slug": "2025-ke-biao",
+    "title": "课表",
+    "date": "2025.9",
+    "contentFile": "2025-ke-biao.html"
+  },
+  {
     "slug": "2025-shi-tang-wai-fu-ti-chai-chu",
     "title": "食堂外扶梯拆除",
     "date": "2025.10",
@@ -413,6 +469,13 @@
     "contentFile": "2026-shi-gong.html"
   },
   {
+    "yqid": "ay1lwe0wi4eks5dv",
+    "slug": "2026-chun-ji-xue-qi-ke-biao",
+    "title": "春季学期课表",
+    "date": "2026.3",
+    "contentFile": "2026-chun-ji-xue-qi-ke-biao.html"
+  },
+  {
     "yqid": "xlet2wxgvvcdkg0y",
     "slug": "2026-bei-qiang-bian-zhan-ban-geng-huan-dai-kao",
     "title": "北墙边展板更换（待考）",
@@ -421,9 +484,9 @@
   },
   {
     "yqid": "fytuabh1wr7mpbi5",
-    "slug": "2026-dong-qiang-chai-chu-lao-zhao-pian-dai-bu",
-    "title": "东墙拆除（老照片待补）",
+    "slug": "2026-ao-yun-qiang-chai-chu-lao-zhao-pian-dai-bu",
+    "title": "奥运墙拆除（老照片待补）",
     "date": "2026.8.16",
-    "contentFile": "2026-dong-qiang-chai-chu-lao-zhao-pian-dai-bu.html"
+    "contentFile": "2026-ao-yun-qiang-chai-chu-lao-zhao-pian-dai-bu.html"
   }
 ]

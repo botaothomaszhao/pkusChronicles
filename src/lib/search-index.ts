@@ -24,13 +24,14 @@ function decodeEntities(value: string): string {
   });
 }
 
-/** 正文 HTML 转纯文本：剔除样式、脚本与标签。 */
+/** 正文 HTML 转纯文本：剔除样式、脚本与标签，保留链接地址。 */
 function htmlToText(html: string): string {
   return decodeEntities(
     html
       .replace(/<script[\s\S]*?<\/script>/gi, ' ')
       .replace(/<style[\s\S]*?<\/style>/gi, ' ')
       .replace(/<!--[\s\S]*?-->/g, ' ')
+      .replace(/<a\b[^>]*?\bhref\s*=\s*(["'])(.*?)\1[^>]*>/gi, '$& $2')
       .replace(/<[^>]+>/g, ' ')
   )
     .replace(/\s+/g, ' ')
